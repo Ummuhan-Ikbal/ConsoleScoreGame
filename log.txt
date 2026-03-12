@@ -1,0 +1,1596 @@
+11:42:02.386 | UPDATE → itemSpawned x=94 y=3
+11:42:02.395 | UPDATE → itemSpawned x=22 y=0
+11:42:02.396 | UPDATE → itemSpawned x=105 y=1
+11:42:02.396 | UPDATE → itemSpawned x=100 y=2
+11:42:02.396 | UPDATE → itemSpawned x=17 y=3
+11:42:02.471 | OBJECT_MOVE → itemIndex=0 x=94 y=4
+11:42:02.472 | OBJECT_MOVE → itemIndex=1 x=22 y=1
+11:42:02.472 | OBJECT_MOVE → itemIndex=2 x=105 y=2
+11:42:02.473 | OBJECT_MOVE → itemIndex=3 x=100 y=3
+11:42:02.473 | OBJECT_MOVE → itemIndex=4 x=17 y=4
+11:42:02.599 | OBJECT_MOVE → itemIndex=0 x=94 y=5
+11:42:02.600 | OBJECT_MOVE → itemIndex=1 x=22 y=2
+11:42:02.600 | OBJECT_MOVE → itemIndex=2 x=105 y=3
+11:42:02.601 | OBJECT_MOVE → itemIndex=3 x=100 y=4
+11:42:02.601 | OBJECT_MOVE → itemIndex=4 x=17 y=5
+11:42:02.737 | OBJECT_MOVE → itemIndex=0 x=94 y=6
+11:42:02.737 | OBJECT_MOVE → itemIndex=1 x=22 y=3
+11:42:02.738 | OBJECT_MOVE → itemIndex=2 x=105 y=4
+11:42:02.738 | OBJECT_MOVE → itemIndex=3 x=100 y=5
+11:42:02.738 | OBJECT_MOVE → itemIndex=4 x=17 y=6
+11:42:02.849 | OBJECT_MOVE → itemIndex=0 x=94 y=7
+11:42:02.850 | OBJECT_MOVE → itemIndex=1 x=22 y=4
+11:42:02.850 | OBJECT_MOVE → itemIndex=2 x=105 y=5
+11:42:02.850 | OBJECT_MOVE → itemIndex=3 x=100 y=6
+11:42:02.851 | OBJECT_MOVE → itemIndex=4 x=17 y=7
+11:42:02.984 | OBJECT_MOVE → itemIndex=0 x=94 y=8
+11:42:02.984 | OBJECT_MOVE → itemIndex=1 x=22 y=5
+11:42:02.985 | OBJECT_MOVE → itemIndex=2 x=105 y=6
+11:42:02.985 | OBJECT_MOVE → itemIndex=3 x=100 y=7
+11:42:02.985 | OBJECT_MOVE → itemIndex=4 x=17 y=8
+11:42:03.100 | OBJECT_MOVE → itemIndex=0 x=94 y=9
+11:42:03.101 | OBJECT_MOVE → itemIndex=1 x=22 y=6
+11:42:03.101 | OBJECT_MOVE → itemIndex=2 x=105 y=7
+11:42:03.101 | OBJECT_MOVE → itemIndex=3 x=100 y=8
+11:42:03.102 | OBJECT_MOVE → itemIndex=4 x=17 y=9
+11:42:03.241 | OBJECT_MOVE → itemIndex=0 x=94 y=10
+11:42:03.242 | OBJECT_MOVE → itemIndex=1 x=22 y=7
+11:42:03.243 | OBJECT_MOVE → itemIndex=2 x=105 y=8
+11:42:03.243 | OBJECT_MOVE → itemIndex=3 x=100 y=9
+11:42:03.243 | OBJECT_MOVE → itemIndex=4 x=17 y=10
+11:42:03.357 | OBJECT_MOVE → itemIndex=0 x=94 y=11
+11:42:03.357 | OBJECT_MOVE → itemIndex=1 x=22 y=8
+11:42:03.358 | OBJECT_MOVE → itemIndex=2 x=105 y=9
+11:42:03.358 | OBJECT_MOVE → itemIndex=3 x=100 y=10
+11:42:03.359 | OBJECT_MOVE → itemIndex=4 x=17 y=11
+11:42:03.474 | OBJECT_MOVE → itemIndex=0 x=94 y=12
+11:42:03.475 | OBJECT_MOVE → itemIndex=1 x=22 y=9
+11:42:03.476 | OBJECT_MOVE → itemIndex=2 x=105 y=10
+11:42:03.476 | OBJECT_MOVE → itemIndex=3 x=100 y=11
+11:42:03.478 | OBJECT_MOVE → itemIndex=4 x=17 y=12
+11:42:03.603 | OBJECT_MOVE → itemIndex=0 x=94 y=13
+11:42:03.604 | OBJECT_MOVE → itemIndex=1 x=22 y=10
+11:42:03.604 | OBJECT_MOVE → itemIndex=2 x=105 y=11
+11:42:03.605 | OBJECT_MOVE → itemIndex=3 x=100 y=12
+11:42:03.605 | OBJECT_MOVE → itemIndex=4 x=17 y=13
+11:42:03.745 | OBJECT_MOVE → itemIndex=0 x=94 y=14
+11:42:03.746 | OBJECT_MOVE → itemIndex=1 x=22 y=11
+11:42:03.746 | OBJECT_MOVE → itemIndex=2 x=105 y=12
+11:42:03.747 | OBJECT_MOVE → itemIndex=3 x=100 y=13
+11:42:03.747 | OBJECT_MOVE → itemIndex=4 x=17 y=14
+11:42:03.871 | OBJECT_MOVE → itemIndex=0 x=94 y=15
+11:42:03.872 | OBJECT_MOVE → itemIndex=1 x=22 y=12
+11:42:03.873 | OBJECT_MOVE → itemIndex=2 x=105 y=13
+11:42:03.873 | OBJECT_MOVE → itemIndex=3 x=100 y=14
+11:42:03.874 | OBJECT_MOVE → itemIndex=4 x=17 y=15
+11:42:03.989 | OBJECT_MOVE → itemIndex=0 x=94 y=16
+11:42:03.989 | OBJECT_MOVE → itemIndex=1 x=22 y=13
+11:42:03.990 | OBJECT_MOVE → itemIndex=2 x=105 y=14
+11:42:03.990 | OBJECT_MOVE → itemIndex=3 x=100 y=15
+11:42:03.990 | OBJECT_MOVE → itemIndex=4 x=17 y=16
+11:42:04.118 | OBJECT_MOVE → itemIndex=0 x=94 y=17
+11:42:04.118 | OBJECT_MOVE → itemIndex=1 x=22 y=14
+11:42:04.118 | OBJECT_MOVE → itemIndex=2 x=105 y=15
+11:42:04.119 | OBJECT_MOVE → itemIndex=3 x=100 y=16
+11:42:04.119 | OBJECT_MOVE → itemIndex=4 x=17 y=17
+11:42:04.238 | OBJECT_MOVE → itemIndex=0 x=94 y=18
+11:42:04.239 | OBJECT_MOVE → itemIndex=1 x=22 y=15
+11:42:04.239 | OBJECT_MOVE → itemIndex=2 x=105 y=16
+11:42:04.240 | OBJECT_MOVE → itemIndex=3 x=100 y=17
+11:42:04.240 | OBJECT_MOVE → itemIndex=4 x=17 y=18
+11:42:04.334 | INPUT → key=RightArrow playerX=20 playerY=15
+11:42:04.335 | PLAYER_MOVED → x=21 y=15
+11:42:04.379 | OBJECT_MOVE → itemIndex=0 x=94 y=19
+11:42:04.380 | OBJECT_MOVE → itemIndex=1 x=22 y=16
+11:42:04.381 | OBJECT_MOVE → itemIndex=2 x=105 y=17
+11:42:04.381 | OBJECT_MOVE → itemIndex=3 x=100 y=18
+11:42:04.381 | OBJECT_MOVE → itemIndex=4 x=17 y=19
+11:42:04.504 | OBJECT_MOVE → itemIndex=0 x=94 y=20
+11:42:04.505 | OBJECT_MOVE → itemIndex=1 x=22 y=17
+11:42:04.505 | OBJECT_MOVE → itemIndex=2 x=105 y=18
+11:42:04.506 | OBJECT_MOVE → itemIndex=3 x=100 y=19
+11:42:04.506 | OBJECT_MOVE → itemIndex=4 x=17 y=20
+11:42:04.605 | OBJECT_MOVE → itemIndex=0 x=94 y=21
+11:42:04.605 | OBJECT_MOVE → itemIndex=1 x=22 y=18
+11:42:04.606 | OBJECT_MOVE → itemIndex=2 x=105 y=19
+11:42:04.606 | OBJECT_MOVE → itemIndex=3 x=100 y=20
+11:42:04.606 | OBJECT_MOVE → itemIndex=4 x=17 y=21
+11:42:04.733 | OBJECT_MOVE → itemIndex=0 x=94 y=22
+11:42:04.734 | OBJECT_MOVE → itemIndex=1 x=22 y=19
+11:42:04.734 | OBJECT_MOVE → itemIndex=2 x=105 y=20
+11:42:04.735 | OBJECT_MOVE → itemIndex=3 x=100 y=21
+11:42:04.735 | OBJECT_MOVE → itemIndex=4 x=17 y=22
+11:42:04.874 | OBJECT_MOVE → itemIndex=0 x=94 y=23
+11:42:04.875 | OBJECT_MOVE → itemIndex=1 x=22 y=20
+11:42:04.875 | OBJECT_MOVE → itemIndex=2 x=105 y=21
+11:42:04.875 | OBJECT_MOVE → itemIndex=3 x=100 y=22
+11:42:04.876 | OBJECT_MOVE → itemIndex=4 x=17 y=23
+11:42:05.004 | OBJECT_MOVE → itemIndex=0 x=94 y=24
+11:42:05.005 | OBJECT_MOVE → itemIndex=1 x=22 y=21
+11:42:05.005 | OBJECT_MOVE → itemIndex=2 x=105 y=22
+11:42:05.006 | OBJECT_MOVE → itemIndex=3 x=100 y=23
+11:42:05.006 | OBJECT_MOVE → itemIndex=4 x=17 y=24
+11:42:05.088 | INPUT → key=RightArrow playerX=21 playerY=15
+11:42:05.089 | PLAYER_MOVED → x=22 y=15
+11:42:05.138 | OBJECT_MOVE → itemIndex=0 x=94 y=25
+11:42:05.138 | OBJECT_MOVE → itemIndex=1 x=22 y=22
+11:42:05.139 | OBJECT_MOVE → itemIndex=2 x=105 y=23
+11:42:05.139 | OBJECT_MOVE → itemIndex=3 x=100 y=24
+11:42:05.140 | OBJECT_MOVE → itemIndex=4 x=17 y=25
+11:42:05.283 | OBJECT_MOVE → itemIndex=0 x=94 y=26
+11:42:05.284 | OBJECT_MOVE → itemIndex=1 x=22 y=23
+11:42:05.284 | OBJECT_MOVE → itemIndex=2 x=105 y=24
+11:42:05.285 | OBJECT_MOVE → itemIndex=3 x=100 y=25
+11:42:05.285 | OBJECT_MOVE → itemIndex=4 x=17 y=26
+11:42:05.398 | OBJECT_MOVE → itemIndex=0 x=94 y=27
+11:42:05.399 | OBJECT_MOVE → itemIndex=1 x=22 y=24
+11:42:05.399 | OBJECT_MOVE → itemIndex=2 x=105 y=25
+11:42:05.399 | OBJECT_MOVE → itemIndex=3 x=100 y=26
+11:42:05.399 | OBJECT_MOVE → itemIndex=4 x=17 y=27
+11:42:05.539 | OBJECT_MOVE → itemIndex=0 x=94 y=28
+11:42:05.539 | OBJECT_MOVE → itemIndex=1 x=22 y=25
+11:42:05.539 | OBJECT_MOVE → itemIndex=2 x=105 y=26
+11:42:05.540 | OBJECT_MOVE → itemIndex=3 x=100 y=27
+11:42:05.540 | OBJECT_MOVE → itemIndex=4 x=17 y=28
+11:42:05.659 | OBJECT_MOVE → itemIndex=0 x=94 y=29
+11:42:05.659 | OBJECT_MOVE → itemIndex=1 x=22 y=26
+11:42:05.660 | OBJECT_MOVE → itemIndex=2 x=105 y=27
+11:42:05.660 | OBJECT_MOVE → itemIndex=3 x=100 y=28
+11:42:05.660 | OBJECT_MOVE → itemIndex=4 x=17 y=29
+11:42:05.705 | INPUT → key=RightArrow playerX=22 playerY=15
+11:42:05.706 | PLAYER_MOVED → x=23 y=15
+11:42:05.751 | INPUT → key=RightArrow playerX=23 playerY=15
+11:42:05.751 | PLAYER_MOVED → x=24 y=15
+11:42:05.798 | INPUT → key=RightArrow playerX=24 playerY=15
+11:42:05.799 | PLAYER_MOVED → x=25 y=15
+11:42:05.799 | UPDATE → itemSpawned x=37 y=0
+11:42:05.800 | OBJECT_MOVE → itemIndex=1 x=22 y=27
+11:42:05.800 | OBJECT_MOVE → itemIndex=2 x=105 y=28
+11:42:05.800 | OBJECT_MOVE → itemIndex=3 x=100 y=29
+11:42:05.800 | UPDATE → itemSpawned x=34 y=0
+11:42:05.848 | INPUT → key=RightArrow playerX=25 playerY=15
+11:42:05.849 | PLAYER_MOVED → x=26 y=15
+11:42:05.896 | INPUT → key=RightArrow playerX=26 playerY=15
+11:42:05.896 | PLAYER_MOVED → x=27 y=15
+11:42:05.941 | INPUT → key=RightArrow playerX=27 playerY=15
+11:42:05.942 | PLAYER_MOVED → x=28 y=15
+11:42:05.942 | OBJECT_MOVE → itemIndex=0 x=37 y=1
+11:42:05.943 | OBJECT_MOVE → itemIndex=1 x=22 y=28
+11:42:05.943 | OBJECT_MOVE → itemIndex=2 x=105 y=29
+11:42:05.944 | UPDATE → itemSpawned x=115 y=0
+11:42:05.944 | OBJECT_MOVE → itemIndex=4 x=34 y=1
+11:42:05.991 | INPUT → key=RightArrow playerX=28 playerY=15
+11:42:05.991 | PLAYER_MOVED → x=29 y=15
+11:42:06.024 | INPUT → key=RightArrow playerX=29 playerY=15
+11:42:06.025 | PLAYER_MOVED → x=30 y=15
+11:42:06.057 | INPUT → key=RightArrow playerX=30 playerY=15
+11:42:06.058 | PLAYER_MOVED → x=31 y=15
+11:42:06.059 | OBJECT_MOVE → itemIndex=0 x=37 y=2
+11:42:06.059 | OBJECT_MOVE → itemIndex=1 x=22 y=29
+11:42:06.060 | UPDATE → itemSpawned x=15 y=0
+11:42:06.060 | OBJECT_MOVE → itemIndex=3 x=115 y=1
+11:42:06.060 | OBJECT_MOVE → itemIndex=4 x=34 y=2
+11:42:06.106 | INPUT → key=RightArrow playerX=31 playerY=15
+11:42:06.106 | PLAYER_MOVED → x=32 y=15
+11:42:06.152 | INPUT → key=RightArrow playerX=32 playerY=15
+11:42:06.152 | PLAYER_MOVED → x=33 y=15
+11:42:06.199 | INPUT → key=RightArrow playerX=33 playerY=15
+11:42:06.199 | PLAYER_MOVED → x=34 y=15
+11:42:06.199 | OBJECT_MOVE → itemIndex=0 x=37 y=3
+11:42:06.200 | UPDATE → itemSpawned x=97 y=0
+11:42:06.200 | OBJECT_MOVE → itemIndex=2 x=15 y=1
+11:42:06.200 | OBJECT_MOVE → itemIndex=3 x=115 y=2
+11:42:06.201 | OBJECT_MOVE → itemIndex=4 x=34 y=3
+11:42:06.242 | INPUT → key=RightArrow playerX=34 playerY=15
+11:42:06.242 | PLAYER_MOVED → x=35 y=15
+11:42:06.289 | INPUT → key=RightArrow playerX=35 playerY=15
+11:42:06.289 | PLAYER_MOVED → x=36 y=15
+11:42:06.337 | INPUT → key=RightArrow playerX=36 playerY=15
+11:42:06.338 | PLAYER_MOVED → x=37 y=15
+11:42:06.338 | OBJECT_MOVE → itemIndex=0 x=37 y=4
+11:42:06.339 | OBJECT_MOVE → itemIndex=1 x=97 y=1
+11:42:06.339 | OBJECT_MOVE → itemIndex=2 x=15 y=2
+11:42:06.339 | OBJECT_MOVE → itemIndex=3 x=115 y=3
+11:42:06.340 | OBJECT_MOVE → itemIndex=4 x=34 y=4
+11:42:06.384 | INPUT → key=RightArrow playerX=37 playerY=15
+11:42:06.385 | PLAYER_MOVED → x=38 y=15
+11:42:06.422 | INPUT → key=RightArrow playerX=38 playerY=15
+11:42:06.422 | PLAYER_MOVED → x=39 y=15
+11:42:06.468 | INPUT → key=RightArrow playerX=39 playerY=15
+11:42:06.469 | PLAYER_MOVED → x=40 y=15
+11:42:06.469 | OBJECT_MOVE → itemIndex=0 x=37 y=5
+11:42:06.470 | OBJECT_MOVE → itemIndex=1 x=97 y=2
+11:42:06.470 | OBJECT_MOVE → itemIndex=2 x=15 y=3
+11:42:06.470 | OBJECT_MOVE → itemIndex=3 x=115 y=4
+11:42:06.470 | OBJECT_MOVE → itemIndex=4 x=34 y=5
+11:42:06.521 | INPUT → key=RightArrow playerX=40 playerY=15
+11:42:06.522 | PLAYER_MOVED → x=41 y=15
+11:42:06.557 | INPUT → key=RightArrow playerX=41 playerY=15
+11:42:06.558 | PLAYER_MOVED → x=42 y=15
+11:42:06.603 | INPUT → key=RightArrow playerX=42 playerY=15
+11:42:06.604 | PLAYER_MOVED → x=43 y=15
+11:42:06.604 | OBJECT_MOVE → itemIndex=0 x=37 y=6
+11:42:06.605 | OBJECT_MOVE → itemIndex=1 x=97 y=3
+11:42:06.605 | OBJECT_MOVE → itemIndex=2 x=15 y=4
+11:42:06.606 | OBJECT_MOVE → itemIndex=3 x=115 y=5
+11:42:06.607 | OBJECT_MOVE → itemIndex=4 x=34 y=6
+11:42:06.641 | INPUT → key=RightArrow playerX=43 playerY=15
+11:42:06.642 | PLAYER_MOVED → x=44 y=15
+11:42:06.692 | INPUT → key=RightArrow playerX=44 playerY=15
+11:42:06.693 | PLAYER_MOVED → x=45 y=15
+11:42:06.741 | INPUT → key=RightArrow playerX=45 playerY=15
+11:42:06.742 | PLAYER_MOVED → x=46 y=15
+11:42:06.742 | OBJECT_MOVE → itemIndex=0 x=37 y=7
+11:42:06.742 | OBJECT_MOVE → itemIndex=1 x=97 y=4
+11:42:06.743 | OBJECT_MOVE → itemIndex=2 x=15 y=5
+11:42:06.743 | OBJECT_MOVE → itemIndex=3 x=115 y=6
+11:42:06.743 | OBJECT_MOVE → itemIndex=4 x=34 y=7
+11:42:06.857 | OBJECT_MOVE → itemIndex=0 x=37 y=8
+11:42:06.857 | OBJECT_MOVE → itemIndex=1 x=97 y=5
+11:42:06.858 | OBJECT_MOVE → itemIndex=2 x=15 y=6
+11:42:06.858 | OBJECT_MOVE → itemIndex=3 x=115 y=7
+11:42:06.859 | OBJECT_MOVE → itemIndex=4 x=34 y=8
+11:42:06.988 | OBJECT_MOVE → itemIndex=0 x=37 y=9
+11:42:06.989 | OBJECT_MOVE → itemIndex=1 x=97 y=6
+11:42:06.989 | OBJECT_MOVE → itemIndex=2 x=15 y=7
+11:42:06.990 | OBJECT_MOVE → itemIndex=3 x=115 y=8
+11:42:06.990 | OBJECT_MOVE → itemIndex=4 x=34 y=9
+11:42:07.122 | OBJECT_MOVE → itemIndex=0 x=37 y=10
+11:42:07.122 | OBJECT_MOVE → itemIndex=1 x=97 y=7
+11:42:07.123 | OBJECT_MOVE → itemIndex=2 x=15 y=8
+11:42:07.123 | OBJECT_MOVE → itemIndex=3 x=115 y=9
+11:42:07.124 | OBJECT_MOVE → itemIndex=4 x=34 y=10
+11:42:07.242 | OBJECT_MOVE → itemIndex=0 x=37 y=11
+11:42:07.242 | OBJECT_MOVE → itemIndex=1 x=97 y=8
+11:42:07.243 | OBJECT_MOVE → itemIndex=2 x=15 y=9
+11:42:07.243 | OBJECT_MOVE → itemIndex=3 x=115 y=10
+11:42:07.244 | OBJECT_MOVE → itemIndex=4 x=34 y=11
+11:42:07.288 | INPUT → key=LeftArrow playerX=46 playerY=15
+11:42:07.288 | PLAYER_MOVED → x=45 y=15
+11:42:07.358 | OBJECT_MOVE → itemIndex=0 x=37 y=12
+11:42:07.358 | OBJECT_MOVE → itemIndex=1 x=97 y=9
+11:42:07.358 | OBJECT_MOVE → itemIndex=2 x=15 y=10
+11:42:07.359 | OBJECT_MOVE → itemIndex=3 x=115 y=11
+11:42:07.359 | OBJECT_MOVE → itemIndex=4 x=34 y=12
+11:42:07.485 | OBJECT_MOVE → itemIndex=0 x=37 y=13
+11:42:07.485 | OBJECT_MOVE → itemIndex=1 x=97 y=10
+11:42:07.486 | OBJECT_MOVE → itemIndex=2 x=15 y=11
+11:42:07.486 | OBJECT_MOVE → itemIndex=3 x=115 y=12
+11:42:07.486 | OBJECT_MOVE → itemIndex=4 x=34 y=13
+11:42:07.536 | INPUT → key=LeftArrow playerX=45 playerY=15
+11:42:07.536 | PLAYER_MOVED → x=44 y=15
+11:42:07.622 | OBJECT_MOVE → itemIndex=0 x=37 y=14
+11:42:07.623 | OBJECT_MOVE → itemIndex=1 x=97 y=11
+11:42:07.623 | OBJECT_MOVE → itemIndex=2 x=15 y=12
+11:42:07.623 | OBJECT_MOVE → itemIndex=3 x=115 y=13
+11:42:07.624 | OBJECT_MOVE → itemIndex=4 x=34 y=14
+11:42:07.705 | INPUT → key=LeftArrow playerX=44 playerY=15
+11:42:07.705 | PLAYER_MOVED → x=43 y=15
+11:42:07.742 | OBJECT_MOVE → itemIndex=0 x=37 y=15
+11:42:07.743 | OBJECT_MOVE → itemIndex=1 x=97 y=12
+11:42:07.743 | OBJECT_MOVE → itemIndex=2 x=15 y=13
+11:42:07.743 | OBJECT_MOVE → itemIndex=3 x=115 y=14
+11:42:07.744 | OBJECT_MOVE → itemIndex=4 x=34 y=15
+11:42:07.888 | OBJECT_MOVE → itemIndex=0 x=37 y=16
+11:42:07.888 | OBJECT_MOVE → itemIndex=1 x=97 y=13
+11:42:07.889 | OBJECT_MOVE → itemIndex=2 x=15 y=14
+11:42:07.889 | OBJECT_MOVE → itemIndex=3 x=115 y=15
+11:42:07.890 | OBJECT_MOVE → itemIndex=4 x=34 y=16
+11:42:08.025 | OBJECT_MOVE → itemIndex=0 x=37 y=17
+11:42:08.026 | OBJECT_MOVE → itemIndex=1 x=97 y=14
+11:42:08.026 | OBJECT_MOVE → itemIndex=2 x=15 y=15
+11:42:08.026 | OBJECT_MOVE → itemIndex=3 x=115 y=16
+11:42:08.027 | OBJECT_MOVE → itemIndex=4 x=34 y=17
+11:42:08.122 | INPUT → key=LeftArrow playerX=43 playerY=15
+11:42:08.122 | PLAYER_MOVED → x=42 y=15
+11:42:08.157 | OBJECT_MOVE → itemIndex=0 x=37 y=18
+11:42:08.157 | OBJECT_MOVE → itemIndex=1 x=97 y=15
+11:42:08.158 | OBJECT_MOVE → itemIndex=2 x=15 y=16
+11:42:08.158 | OBJECT_MOVE → itemIndex=3 x=115 y=17
+11:42:08.158 | OBJECT_MOVE → itemIndex=4 x=34 y=18
+11:42:08.289 | OBJECT_MOVE → itemIndex=0 x=37 y=19
+11:42:08.289 | OBJECT_MOVE → itemIndex=1 x=97 y=16
+11:42:08.290 | OBJECT_MOVE → itemIndex=2 x=15 y=17
+11:42:08.290 | OBJECT_MOVE → itemIndex=3 x=115 y=18
+11:42:08.290 | OBJECT_MOVE → itemIndex=4 x=34 y=19
+11:42:08.422 | OBJECT_MOVE → itemIndex=0 x=37 y=20
+11:42:08.422 | OBJECT_MOVE → itemIndex=1 x=97 y=17
+11:42:08.422 | OBJECT_MOVE → itemIndex=2 x=15 y=18
+11:42:08.423 | OBJECT_MOVE → itemIndex=3 x=115 y=19
+11:42:08.423 | OBJECT_MOVE → itemIndex=4 x=34 y=20
+11:42:08.542 | OBJECT_MOVE → itemIndex=0 x=37 y=21
+11:42:08.542 | OBJECT_MOVE → itemIndex=1 x=97 y=18
+11:42:08.542 | OBJECT_MOVE → itemIndex=2 x=15 y=19
+11:42:08.542 | OBJECT_MOVE → itemIndex=3 x=115 y=20
+11:42:08.543 | OBJECT_MOVE → itemIndex=4 x=34 y=21
+11:42:08.658 | OBJECT_MOVE → itemIndex=0 x=37 y=22
+11:42:08.659 | OBJECT_MOVE → itemIndex=1 x=97 y=19
+11:42:08.659 | OBJECT_MOVE → itemIndex=2 x=15 y=20
+11:42:08.659 | OBJECT_MOVE → itemIndex=3 x=115 y=21
+11:42:08.659 | OBJECT_MOVE → itemIndex=4 x=34 y=22
+11:42:08.775 | OBJECT_MOVE → itemIndex=0 x=37 y=23
+11:42:08.775 | OBJECT_MOVE → itemIndex=1 x=97 y=20
+11:42:08.776 | OBJECT_MOVE → itemIndex=2 x=15 y=21
+11:42:08.776 | OBJECT_MOVE → itemIndex=3 x=115 y=22
+11:42:08.776 | OBJECT_MOVE → itemIndex=4 x=34 y=23
+11:42:08.903 | OBJECT_MOVE → itemIndex=0 x=37 y=24
+11:42:08.904 | OBJECT_MOVE → itemIndex=1 x=97 y=21
+11:42:08.904 | OBJECT_MOVE → itemIndex=2 x=15 y=22
+11:42:08.904 | OBJECT_MOVE → itemIndex=3 x=115 y=23
+11:42:08.905 | OBJECT_MOVE → itemIndex=4 x=34 y=24
+11:42:08.988 | INPUT → key=LeftArrow playerX=42 playerY=15
+11:42:08.989 | PLAYER_MOVED → x=41 y=15
+11:42:09.022 | OBJECT_MOVE → itemIndex=0 x=37 y=25
+11:42:09.030 | OBJECT_MOVE → itemIndex=1 x=97 y=22
+11:42:09.031 | OBJECT_MOVE → itemIndex=2 x=15 y=23
+11:42:09.032 | OBJECT_MOVE → itemIndex=3 x=115 y=24
+11:42:09.032 | OBJECT_MOVE → itemIndex=4 x=34 y=25
+11:42:09.157 | OBJECT_MOVE → itemIndex=0 x=37 y=26
+11:42:09.158 | OBJECT_MOVE → itemIndex=1 x=97 y=23
+11:42:09.158 | OBJECT_MOVE → itemIndex=2 x=15 y=24
+11:42:09.158 | OBJECT_MOVE → itemIndex=3 x=115 y=25
+11:42:09.159 | OBJECT_MOVE → itemIndex=4 x=34 y=26
+11:42:09.257 | OBJECT_MOVE → itemIndex=0 x=37 y=27
+11:42:09.257 | OBJECT_MOVE → itemIndex=1 x=97 y=24
+11:42:09.258 | OBJECT_MOVE → itemIndex=2 x=15 y=25
+11:42:09.258 | OBJECT_MOVE → itemIndex=3 x=115 y=26
+11:42:09.258 | OBJECT_MOVE → itemIndex=4 x=34 y=27
+11:42:09.389 | OBJECT_MOVE → itemIndex=0 x=37 y=28
+11:42:09.390 | OBJECT_MOVE → itemIndex=1 x=97 y=25
+11:42:09.390 | OBJECT_MOVE → itemIndex=2 x=15 y=26
+11:42:09.390 | OBJECT_MOVE → itemIndex=3 x=115 y=27
+11:42:09.390 | OBJECT_MOVE → itemIndex=4 x=34 y=28
+11:42:09.542 | OBJECT_MOVE → itemIndex=0 x=37 y=29
+11:42:09.543 | OBJECT_MOVE → itemIndex=1 x=97 y=26
+11:42:09.543 | OBJECT_MOVE → itemIndex=2 x=15 y=27
+11:42:09.543 | OBJECT_MOVE → itemIndex=3 x=115 y=28
+11:42:09.544 | OBJECT_MOVE → itemIndex=4 x=34 y=29
+11:42:09.685 | UPDATE → itemSpawned x=37 y=0
+11:42:09.686 | OBJECT_MOVE → itemIndex=1 x=97 y=27
+11:42:09.686 | OBJECT_MOVE → itemIndex=2 x=15 y=28
+11:42:09.686 | OBJECT_MOVE → itemIndex=3 x=115 y=29
+11:42:09.686 | UPDATE → itemSpawned x=83 y=0
+11:42:09.822 | OBJECT_MOVE → itemIndex=0 x=37 y=1
+11:42:09.822 | OBJECT_MOVE → itemIndex=1 x=97 y=28
+11:42:09.823 | OBJECT_MOVE → itemIndex=2 x=15 y=29
+11:42:09.823 | UPDATE → itemSpawned x=114 y=0
+11:42:09.824 | OBJECT_MOVE → itemIndex=4 x=83 y=1
+11:42:09.922 | INPUT → key=LeftArrow playerX=41 playerY=15
+11:42:09.922 | PLAYER_MOVED → x=40 y=15
+11:42:09.957 | OBJECT_MOVE → itemIndex=0 x=37 y=2
+11:42:09.957 | OBJECT_MOVE → itemIndex=1 x=97 y=29
+11:42:09.958 | UPDATE → itemSpawned x=72 y=0
+11:42:09.958 | OBJECT_MOVE → itemIndex=3 x=114 y=1
+11:42:09.959 | OBJECT_MOVE → itemIndex=4 x=83 y=2
+11:42:10.091 | OBJECT_MOVE → itemIndex=0 x=37 y=3
+11:42:10.092 | UPDATE → itemSpawned x=75 y=0
+11:42:10.092 | OBJECT_MOVE → itemIndex=2 x=72 y=1
+11:42:10.093 | OBJECT_MOVE → itemIndex=3 x=114 y=2
+11:42:10.093 | OBJECT_MOVE → itemIndex=4 x=83 y=3
+11:42:10.222 | OBJECT_MOVE → itemIndex=0 x=37 y=4
+11:42:10.222 | OBJECT_MOVE → itemIndex=1 x=75 y=1
+11:42:10.223 | OBJECT_MOVE → itemIndex=2 x=72 y=2
+11:42:10.223 | OBJECT_MOVE → itemIndex=3 x=114 y=3
+11:42:10.224 | OBJECT_MOVE → itemIndex=4 x=83 y=4
+11:42:10.357 | OBJECT_MOVE → itemIndex=0 x=37 y=5
+11:42:10.377 | OBJECT_MOVE → itemIndex=1 x=75 y=2
+11:42:10.377 | OBJECT_MOVE → itemIndex=2 x=72 y=3
+11:42:10.377 | OBJECT_MOVE → itemIndex=3 x=114 y=4
+11:42:10.378 | OBJECT_MOVE → itemIndex=4 x=83 y=5
+11:42:10.422 | INPUT → key=LeftArrow playerX=40 playerY=15
+11:42:10.423 | PLAYER_MOVED → x=39 y=15
+11:42:10.489 | OBJECT_MOVE → itemIndex=0 x=37 y=6
+11:42:10.490 | OBJECT_MOVE → itemIndex=1 x=75 y=3
+11:42:10.490 | OBJECT_MOVE → itemIndex=2 x=72 y=4
+11:42:10.491 | OBJECT_MOVE → itemIndex=3 x=114 y=5
+11:42:10.491 | OBJECT_MOVE → itemIndex=4 x=83 y=6
+11:42:10.622 | OBJECT_MOVE → itemIndex=0 x=37 y=7
+11:42:10.623 | OBJECT_MOVE → itemIndex=1 x=75 y=4
+11:42:10.623 | OBJECT_MOVE → itemIndex=2 x=72 y=5
+11:42:10.623 | OBJECT_MOVE → itemIndex=3 x=114 y=6
+11:42:10.624 | OBJECT_MOVE → itemIndex=4 x=83 y=7
+11:42:10.723 | OBJECT_MOVE → itemIndex=0 x=37 y=8
+11:42:10.724 | OBJECT_MOVE → itemIndex=1 x=75 y=5
+11:42:10.724 | OBJECT_MOVE → itemIndex=2 x=72 y=6
+11:42:10.725 | OBJECT_MOVE → itemIndex=3 x=114 y=7
+11:42:10.725 | OBJECT_MOVE → itemIndex=4 x=83 y=8
+11:42:10.849 | OBJECT_MOVE → itemIndex=0 x=37 y=9
+11:42:10.850 | OBJECT_MOVE → itemIndex=1 x=75 y=6
+11:42:10.851 | OBJECT_MOVE → itemIndex=2 x=72 y=7
+11:42:10.851 | OBJECT_MOVE → itemIndex=3 x=114 y=8
+11:42:10.852 | OBJECT_MOVE → itemIndex=4 x=83 y=9
+11:42:10.897 | INPUT → key=LeftArrow playerX=39 playerY=15
+11:42:10.898 | PLAYER_MOVED → x=38 y=15
+11:42:10.992 | OBJECT_MOVE → itemIndex=0 x=37 y=10
+11:42:10.992 | OBJECT_MOVE → itemIndex=1 x=75 y=7
+11:42:10.992 | OBJECT_MOVE → itemIndex=2 x=72 y=8
+11:42:10.992 | OBJECT_MOVE → itemIndex=3 x=114 y=9
+11:42:10.993 | OBJECT_MOVE → itemIndex=4 x=83 y=10
+11:42:11.144 | OBJECT_MOVE → itemIndex=0 x=37 y=11
+11:42:11.145 | OBJECT_MOVE → itemIndex=1 x=75 y=8
+11:42:11.145 | OBJECT_MOVE → itemIndex=2 x=72 y=9
+11:42:11.145 | OBJECT_MOVE → itemIndex=3 x=114 y=10
+11:42:11.146 | OBJECT_MOVE → itemIndex=4 x=83 y=11
+11:42:11.230 | INPUT → key=LeftArrow playerX=38 playerY=15
+11:42:11.230 | PLAYER_MOVED → x=37 y=15
+11:42:11.278 | OBJECT_MOVE → itemIndex=0 x=37 y=12
+11:42:11.278 | OBJECT_MOVE → itemIndex=1 x=75 y=9
+11:42:11.279 | OBJECT_MOVE → itemIndex=2 x=72 y=10
+11:42:11.279 | OBJECT_MOVE → itemIndex=3 x=114 y=11
+11:42:11.279 | OBJECT_MOVE → itemIndex=4 x=83 y=12
+11:42:11.398 | OBJECT_MOVE → itemIndex=0 x=37 y=13
+11:42:11.398 | OBJECT_MOVE → itemIndex=1 x=75 y=10
+11:42:11.399 | OBJECT_MOVE → itemIndex=2 x=72 y=11
+11:42:11.399 | OBJECT_MOVE → itemIndex=3 x=114 y=12
+11:42:11.399 | OBJECT_MOVE → itemIndex=4 x=83 y=13
+11:42:11.522 | OBJECT_MOVE → itemIndex=0 x=37 y=14
+11:42:11.523 | OBJECT_MOVE → itemIndex=1 x=75 y=11
+11:42:11.523 | OBJECT_MOVE → itemIndex=2 x=72 y=12
+11:42:11.524 | OBJECT_MOVE → itemIndex=3 x=114 y=13
+11:42:11.524 | OBJECT_MOVE → itemIndex=4 x=83 y=14
+11:42:11.656 | OBJECT_MOVE → itemIndex=0 x=37 y=15
+11:42:11.657 | OBJECT_MOVE → itemIndex=1 x=75 y=12
+11:42:11.658 | OBJECT_MOVE → itemIndex=2 x=72 y=13
+11:42:11.658 | OBJECT_MOVE → itemIndex=3 x=114 y=14
+11:42:11.658 | OBJECT_MOVE → itemIndex=4 x=83 y=15
+11:42:11.659 | COLLISION → score=1 playerX=37 playerY=15
+11:42:11.659 | UPDATE → itemSpawned after collision x=1 y=0
+11:42:11.790 | OBJECT_MOVE → itemIndex=0 x=1 y=1
+11:42:11.791 | OBJECT_MOVE → itemIndex=1 x=75 y=13
+11:42:11.791 | OBJECT_MOVE → itemIndex=2 x=72 y=14
+11:42:11.791 | OBJECT_MOVE → itemIndex=3 x=114 y=15
+11:42:11.792 | OBJECT_MOVE → itemIndex=4 x=83 y=16
+11:42:11.942 | OBJECT_MOVE → itemIndex=0 x=1 y=2
+11:42:11.942 | OBJECT_MOVE → itemIndex=1 x=75 y=14
+11:42:11.943 | OBJECT_MOVE → itemIndex=2 x=72 y=15
+11:42:11.943 | OBJECT_MOVE → itemIndex=3 x=114 y=16
+11:42:11.943 | OBJECT_MOVE → itemIndex=4 x=83 y=17
+11:42:12.058 | OBJECT_MOVE → itemIndex=0 x=1 y=3
+11:42:12.058 | OBJECT_MOVE → itemIndex=1 x=75 y=15
+11:42:12.058 | OBJECT_MOVE → itemIndex=2 x=72 y=16
+11:42:12.059 | OBJECT_MOVE → itemIndex=3 x=114 y=17
+11:42:12.059 | OBJECT_MOVE → itemIndex=4 x=83 y=18
+11:42:12.137 | INPUT → key=RightArrow playerX=37 playerY=15
+11:42:12.138 | PLAYER_MOVED → x=38 y=15
+11:42:12.172 | OBJECT_MOVE → itemIndex=0 x=1 y=4
+11:42:12.172 | OBJECT_MOVE → itemIndex=1 x=75 y=16
+11:42:12.173 | OBJECT_MOVE → itemIndex=2 x=72 y=17
+11:42:12.173 | OBJECT_MOVE → itemIndex=3 x=114 y=18
+11:42:12.173 | OBJECT_MOVE → itemIndex=4 x=83 y=19
+11:42:12.292 | OBJECT_MOVE → itemIndex=0 x=1 y=5
+11:42:12.293 | OBJECT_MOVE → itemIndex=1 x=75 y=17
+11:42:12.293 | OBJECT_MOVE → itemIndex=2 x=72 y=18
+11:42:12.293 | OBJECT_MOVE → itemIndex=3 x=114 y=19
+11:42:12.294 | OBJECT_MOVE → itemIndex=4 x=83 y=20
+11:42:12.422 | OBJECT_MOVE → itemIndex=0 x=1 y=6
+11:42:12.423 | OBJECT_MOVE → itemIndex=1 x=75 y=18
+11:42:12.423 | OBJECT_MOVE → itemIndex=2 x=72 y=19
+11:42:12.424 | OBJECT_MOVE → itemIndex=3 x=114 y=20
+11:42:12.424 | OBJECT_MOVE → itemIndex=4 x=83 y=21
+11:42:12.558 | OBJECT_MOVE → itemIndex=0 x=1 y=7
+11:42:12.559 | OBJECT_MOVE → itemIndex=1 x=75 y=19
+11:42:12.559 | OBJECT_MOVE → itemIndex=2 x=72 y=20
+11:42:12.560 | OBJECT_MOVE → itemIndex=3 x=114 y=21
+11:42:12.560 | OBJECT_MOVE → itemIndex=4 x=83 y=22
+11:42:12.688 | OBJECT_MOVE → itemIndex=0 x=1 y=8
+11:42:12.688 | OBJECT_MOVE → itemIndex=1 x=75 y=20
+11:42:12.689 | OBJECT_MOVE → itemIndex=2 x=72 y=21
+11:42:12.689 | OBJECT_MOVE → itemIndex=3 x=114 y=22
+11:42:12.690 | OBJECT_MOVE → itemIndex=4 x=83 y=23
+11:42:12.814 | INPUT → key=LeftArrow playerX=38 playerY=15
+11:42:12.814 | PLAYER_MOVED → x=37 y=15
+11:42:12.815 | OBJECT_MOVE → itemIndex=0 x=1 y=9
+11:42:12.815 | OBJECT_MOVE → itemIndex=1 x=75 y=21
+11:42:12.816 | OBJECT_MOVE → itemIndex=2 x=72 y=22
+11:42:12.816 | OBJECT_MOVE → itemIndex=3 x=114 y=23
+11:42:12.817 | OBJECT_MOVE → itemIndex=4 x=83 y=24
+11:42:12.958 | OBJECT_MOVE → itemIndex=0 x=1 y=10
+11:42:12.959 | OBJECT_MOVE → itemIndex=1 x=75 y=22
+11:42:12.959 | OBJECT_MOVE → itemIndex=2 x=72 y=23
+11:42:12.960 | OBJECT_MOVE → itemIndex=3 x=114 y=24
+11:42:12.960 | OBJECT_MOVE → itemIndex=4 x=83 y=25
+11:42:13.085 | OBJECT_MOVE → itemIndex=0 x=1 y=11
+11:42:13.085 | OBJECT_MOVE → itemIndex=1 x=75 y=23
+11:42:13.086 | OBJECT_MOVE → itemIndex=2 x=72 y=24
+11:42:13.087 | OBJECT_MOVE → itemIndex=3 x=114 y=25
+11:42:13.087 | OBJECT_MOVE → itemIndex=4 x=83 y=26
+11:42:13.205 | OBJECT_MOVE → itemIndex=0 x=1 y=12
+11:42:13.206 | OBJECT_MOVE → itemIndex=1 x=75 y=24
+11:42:13.206 | OBJECT_MOVE → itemIndex=2 x=72 y=25
+11:42:13.206 | OBJECT_MOVE → itemIndex=3 x=114 y=26
+11:42:13.207 | OBJECT_MOVE → itemIndex=4 x=83 y=27
+11:42:13.338 | OBJECT_MOVE → itemIndex=0 x=1 y=13
+11:42:13.339 | OBJECT_MOVE → itemIndex=1 x=75 y=25
+11:42:13.339 | OBJECT_MOVE → itemIndex=2 x=72 y=26
+11:42:13.339 | OBJECT_MOVE → itemIndex=3 x=114 y=27
+11:42:13.340 | OBJECT_MOVE → itemIndex=4 x=83 y=28
+11:42:13.464 | OBJECT_MOVE → itemIndex=0 x=1 y=14
+11:42:13.465 | OBJECT_MOVE → itemIndex=1 x=75 y=26
+11:42:13.466 | OBJECT_MOVE → itemIndex=2 x=72 y=27
+11:42:13.466 | OBJECT_MOVE → itemIndex=3 x=114 y=28
+11:42:13.466 | OBJECT_MOVE → itemIndex=4 x=83 y=29
+11:42:13.604 | OBJECT_MOVE → itemIndex=0 x=1 y=15
+11:42:13.605 | OBJECT_MOVE → itemIndex=1 x=75 y=27
+11:42:13.606 | OBJECT_MOVE → itemIndex=2 x=72 y=28
+11:42:13.607 | OBJECT_MOVE → itemIndex=3 x=114 y=29
+11:42:13.607 | UPDATE → itemSpawned x=54 y=0
+11:42:13.653 | INPUT → key=RightArrow playerX=37 playerY=15
+11:42:13.654 | PLAYER_MOVED → x=38 y=15
+11:42:13.732 | OBJECT_MOVE → itemIndex=0 x=1 y=16
+11:42:13.733 | OBJECT_MOVE → itemIndex=1 x=75 y=28
+11:42:13.733 | OBJECT_MOVE → itemIndex=2 x=72 y=29
+11:42:13.733 | UPDATE → itemSpawned x=6 y=0
+11:42:13.733 | OBJECT_MOVE → itemIndex=4 x=54 y=1
+11:42:13.858 | OBJECT_MOVE → itemIndex=0 x=1 y=17
+11:42:13.859 | OBJECT_MOVE → itemIndex=1 x=75 y=29
+11:42:13.861 | UPDATE → itemSpawned x=1 y=0
+11:42:13.861 | OBJECT_MOVE → itemIndex=3 x=6 y=1
+11:42:13.861 | OBJECT_MOVE → itemIndex=4 x=54 y=2
+11:42:13.988 | OBJECT_MOVE → itemIndex=0 x=1 y=18
+11:42:13.989 | UPDATE → itemSpawned x=86 y=0
+11:42:13.990 | OBJECT_MOVE → itemIndex=2 x=1 y=1
+11:42:13.990 | OBJECT_MOVE → itemIndex=3 x=6 y=2
+11:42:13.990 | OBJECT_MOVE → itemIndex=4 x=54 y=3
+11:42:14.130 | OBJECT_MOVE → itemIndex=0 x=1 y=19
+11:42:14.131 | OBJECT_MOVE → itemIndex=1 x=86 y=1
+11:42:14.131 | OBJECT_MOVE → itemIndex=2 x=1 y=2
+11:42:14.131 | OBJECT_MOVE → itemIndex=3 x=6 y=3
+11:42:14.132 | OBJECT_MOVE → itemIndex=4 x=54 y=4
+11:42:14.270 | INPUT → key=RightArrow playerX=38 playerY=15
+11:42:14.271 | PLAYER_MOVED → x=39 y=15
+11:42:14.271 | OBJECT_MOVE → itemIndex=0 x=1 y=20
+11:42:14.272 | OBJECT_MOVE → itemIndex=1 x=86 y=2
+11:42:14.272 | OBJECT_MOVE → itemIndex=2 x=1 y=3
+11:42:14.272 | OBJECT_MOVE → itemIndex=3 x=6 y=4
+11:42:14.272 | OBJECT_MOVE → itemIndex=4 x=54 y=5
+11:42:14.317 | INPUT → key=RightArrow playerX=39 playerY=15
+11:42:14.318 | PLAYER_MOVED → x=40 y=15
+11:42:14.364 | INPUT → key=RightArrow playerX=40 playerY=15
+11:42:14.365 | PLAYER_MOVED → x=41 y=15
+11:42:14.412 | INPUT → key=RightArrow playerX=41 playerY=15
+11:42:14.412 | PLAYER_MOVED → x=42 y=15
+11:42:14.413 | OBJECT_MOVE → itemIndex=0 x=1 y=21
+11:42:14.413 | OBJECT_MOVE → itemIndex=1 x=86 y=3
+11:42:14.413 | OBJECT_MOVE → itemIndex=2 x=1 y=4
+11:42:14.414 | OBJECT_MOVE → itemIndex=3 x=6 y=5
+11:42:14.414 | OBJECT_MOVE → itemIndex=4 x=54 y=6
+11:42:14.458 | INPUT → key=RightArrow playerX=42 playerY=15
+11:42:14.459 | PLAYER_MOVED → x=43 y=15
+11:42:14.504 | INPUT → key=RightArrow playerX=43 playerY=15
+11:42:14.504 | PLAYER_MOVED → x=44 y=15
+11:42:14.538 | INPUT → key=RightArrow playerX=44 playerY=15
+11:42:14.539 | PLAYER_MOVED → x=45 y=15
+11:42:14.539 | OBJECT_MOVE → itemIndex=0 x=1 y=22
+11:42:14.539 | OBJECT_MOVE → itemIndex=1 x=86 y=4
+11:42:14.539 | OBJECT_MOVE → itemIndex=2 x=1 y=5
+11:42:14.539 | OBJECT_MOVE → itemIndex=3 x=6 y=6
+11:42:14.539 | OBJECT_MOVE → itemIndex=4 x=54 y=7
+11:42:14.584 | INPUT → key=RightArrow playerX=45 playerY=15
+11:42:14.585 | PLAYER_MOVED → x=46 y=15
+11:42:14.622 | INPUT → key=RightArrow playerX=46 playerY=15
+11:42:14.623 | PLAYER_MOVED → x=47 y=15
+11:42:14.657 | INPUT → key=RightArrow playerX=47 playerY=15
+11:42:14.658 | PLAYER_MOVED → x=48 y=15
+11:42:14.658 | OBJECT_MOVE → itemIndex=0 x=1 y=23
+11:42:14.658 | OBJECT_MOVE → itemIndex=1 x=86 y=5
+11:42:14.658 | OBJECT_MOVE → itemIndex=2 x=1 y=6
+11:42:14.658 | OBJECT_MOVE → itemIndex=3 x=6 y=7
+11:42:14.659 | OBJECT_MOVE → itemIndex=4 x=54 y=8
+11:42:14.707 | INPUT → key=RightArrow playerX=48 playerY=15
+11:42:14.708 | PLAYER_MOVED → x=49 y=15
+11:42:14.741 | INPUT → key=RightArrow playerX=49 playerY=15
+11:42:14.742 | PLAYER_MOVED → x=50 y=15
+11:42:14.789 | INPUT → key=RightArrow playerX=50 playerY=15
+11:42:14.793 | PLAYER_MOVED → x=51 y=15
+11:42:14.794 | OBJECT_MOVE → itemIndex=0 x=1 y=24
+11:42:14.794 | OBJECT_MOVE → itemIndex=1 x=86 y=6
+11:42:14.795 | OBJECT_MOVE → itemIndex=2 x=1 y=7
+11:42:14.795 | OBJECT_MOVE → itemIndex=3 x=6 y=8
+11:42:14.796 | OBJECT_MOVE → itemIndex=4 x=54 y=9
+11:42:14.835 | INPUT → key=RightArrow playerX=51 playerY=15
+11:42:14.836 | PLAYER_MOVED → x=52 y=15
+11:42:14.883 | INPUT → key=RightArrow playerX=52 playerY=15
+11:42:14.883 | PLAYER_MOVED → x=53 y=15
+11:42:14.929 | INPUT → key=RightArrow playerX=53 playerY=15
+11:42:14.930 | PLAYER_MOVED → x=54 y=15
+11:42:14.930 | OBJECT_MOVE → itemIndex=0 x=1 y=25
+11:42:14.930 | OBJECT_MOVE → itemIndex=1 x=86 y=7
+11:42:14.930 | OBJECT_MOVE → itemIndex=2 x=1 y=8
+11:42:14.931 | OBJECT_MOVE → itemIndex=3 x=6 y=9
+11:42:14.931 | OBJECT_MOVE → itemIndex=4 x=54 y=10
+11:42:14.978 | INPUT → key=RightArrow playerX=54 playerY=15
+11:42:14.978 | PLAYER_MOVED → x=55 y=15
+11:42:15.025 | INPUT → key=RightArrow playerX=55 playerY=15
+11:42:15.025 | PLAYER_MOVED → x=56 y=15
+11:42:15.057 | INPUT → key=RightArrow playerX=56 playerY=15
+11:42:15.057 | PLAYER_MOVED → x=57 y=15
+11:42:15.058 | OBJECT_MOVE → itemIndex=0 x=1 y=26
+11:42:15.058 | OBJECT_MOVE → itemIndex=1 x=86 y=8
+11:42:15.058 | OBJECT_MOVE → itemIndex=2 x=1 y=9
+11:42:15.059 | OBJECT_MOVE → itemIndex=3 x=6 y=10
+11:42:15.059 | OBJECT_MOVE → itemIndex=4 x=54 y=11
+11:42:15.105 | INPUT → key=RightArrow playerX=57 playerY=15
+11:42:15.105 | PLAYER_MOVED → x=58 y=15
+11:42:15.142 | INPUT → key=RightArrow playerX=58 playerY=15
+11:42:15.142 | PLAYER_MOVED → x=59 y=15
+11:42:15.224 | INPUT → key=RightArrow playerX=59 playerY=15
+11:42:15.225 | PLAYER_MOVED → x=60 y=15
+11:42:15.225 | OBJECT_MOVE → itemIndex=0 x=1 y=27
+11:42:15.226 | OBJECT_MOVE → itemIndex=1 x=86 y=9
+11:42:15.226 | OBJECT_MOVE → itemIndex=2 x=1 y=10
+11:42:15.226 | OBJECT_MOVE → itemIndex=3 x=6 y=11
+11:42:15.227 | OBJECT_MOVE → itemIndex=4 x=54 y=12
+11:42:15.272 | INPUT → key=RightArrow playerX=60 playerY=15
+11:42:15.273 | PLAYER_MOVED → x=61 y=15
+11:42:15.322 | INPUT → key=LeftArrow playerX=61 playerY=15
+11:42:15.322 | PLAYER_MOVED → x=60 y=15
+11:42:15.358 | OBJECT_MOVE → itemIndex=0 x=1 y=28
+11:42:15.358 | OBJECT_MOVE → itemIndex=1 x=86 y=10
+11:42:15.358 | OBJECT_MOVE → itemIndex=2 x=1 y=11
+11:42:15.358 | OBJECT_MOVE → itemIndex=3 x=6 y=12
+11:42:15.359 | OBJECT_MOVE → itemIndex=4 x=54 y=13
+11:42:15.485 | OBJECT_MOVE → itemIndex=0 x=1 y=29
+11:42:15.486 | OBJECT_MOVE → itemIndex=1 x=86 y=11
+11:42:15.486 | OBJECT_MOVE → itemIndex=2 x=1 y=12
+11:42:15.487 | OBJECT_MOVE → itemIndex=3 x=6 y=13
+11:42:15.487 | OBJECT_MOVE → itemIndex=4 x=54 y=14
+11:42:15.531 | INPUT → key=LeftArrow playerX=60 playerY=15
+11:42:15.532 | PLAYER_MOVED → x=59 y=15
+11:42:15.625 | UPDATE → itemSpawned x=31 y=0
+11:42:15.626 | OBJECT_MOVE → itemIndex=1 x=86 y=12
+11:42:15.626 | OBJECT_MOVE → itemIndex=2 x=1 y=13
+11:42:15.627 | OBJECT_MOVE → itemIndex=3 x=6 y=14
+11:42:15.628 | OBJECT_MOVE → itemIndex=4 x=54 y=15
+11:42:15.739 | INPUT → key=LeftArrow playerX=59 playerY=15
+11:42:15.740 | PLAYER_MOVED → x=58 y=15
+11:42:15.740 | OBJECT_MOVE → itemIndex=0 x=31 y=1
+11:42:15.740 | OBJECT_MOVE → itemIndex=1 x=86 y=13
+11:42:15.741 | OBJECT_MOVE → itemIndex=2 x=1 y=14
+11:42:15.741 | OBJECT_MOVE → itemIndex=3 x=6 y=15
+11:42:15.741 | OBJECT_MOVE → itemIndex=4 x=54 y=16
+11:42:15.878 | OBJECT_MOVE → itemIndex=0 x=31 y=2
+11:42:15.882 | OBJECT_MOVE → itemIndex=1 x=86 y=14
+11:42:15.883 | OBJECT_MOVE → itemIndex=2 x=1 y=15
+11:42:15.883 | OBJECT_MOVE → itemIndex=3 x=6 y=16
+11:42:15.885 | OBJECT_MOVE → itemIndex=4 x=54 y=17
+11:42:16.019 | OBJECT_MOVE → itemIndex=0 x=31 y=3
+11:42:16.020 | OBJECT_MOVE → itemIndex=1 x=86 y=15
+11:42:16.020 | OBJECT_MOVE → itemIndex=2 x=1 y=16
+11:42:16.021 | OBJECT_MOVE → itemIndex=3 x=6 y=17
+11:42:16.021 | OBJECT_MOVE → itemIndex=4 x=54 y=18
+11:42:16.136 | INPUT → key=LeftArrow playerX=58 playerY=15
+11:42:16.136 | PLAYER_MOVED → x=57 y=15
+11:42:16.136 | OBJECT_MOVE → itemIndex=0 x=31 y=4
+11:42:16.137 | OBJECT_MOVE → itemIndex=1 x=86 y=16
+11:42:16.137 | OBJECT_MOVE → itemIndex=2 x=1 y=17
+11:42:16.137 | OBJECT_MOVE → itemIndex=3 x=6 y=18
+11:42:16.138 | OBJECT_MOVE → itemIndex=4 x=54 y=19
+11:42:16.258 | OBJECT_MOVE → itemIndex=0 x=31 y=5
+11:42:16.258 | OBJECT_MOVE → itemIndex=1 x=86 y=17
+11:42:16.259 | OBJECT_MOVE → itemIndex=2 x=1 y=18
+11:42:16.260 | OBJECT_MOVE → itemIndex=3 x=6 y=19
+11:42:16.260 | OBJECT_MOVE → itemIndex=4 x=54 y=20
+11:42:16.385 | OBJECT_MOVE → itemIndex=0 x=31 y=6
+11:42:16.385 | OBJECT_MOVE → itemIndex=1 x=86 y=18
+11:42:16.386 | OBJECT_MOVE → itemIndex=2 x=1 y=19
+11:42:16.386 | OBJECT_MOVE → itemIndex=3 x=6 y=20
+11:42:16.386 | OBJECT_MOVE → itemIndex=4 x=54 y=21
+11:42:16.522 | OBJECT_MOVE → itemIndex=0 x=31 y=7
+11:42:16.523 | OBJECT_MOVE → itemIndex=1 x=86 y=19
+11:42:16.524 | OBJECT_MOVE → itemIndex=2 x=1 y=20
+11:42:16.524 | OBJECT_MOVE → itemIndex=3 x=6 y=21
+11:42:16.525 | OBJECT_MOVE → itemIndex=4 x=54 y=22
+11:42:16.669 | OBJECT_MOVE → itemIndex=0 x=31 y=8
+11:42:16.673 | OBJECT_MOVE → itemIndex=1 x=86 y=20
+11:42:16.673 | OBJECT_MOVE → itemIndex=2 x=1 y=21
+11:42:16.674 | OBJECT_MOVE → itemIndex=3 x=6 y=22
+11:42:16.674 | OBJECT_MOVE → itemIndex=4 x=54 y=23
+11:42:16.769 | INPUT → key=LeftArrow playerX=57 playerY=15
+11:42:16.769 | PLAYER_MOVED → x=56 y=15
+11:42:16.816 | INPUT → key=LeftArrow playerX=56 playerY=15
+11:42:16.816 | PLAYER_MOVED → x=55 y=15
+11:42:16.817 | OBJECT_MOVE → itemIndex=0 x=31 y=9
+11:42:16.818 | OBJECT_MOVE → itemIndex=1 x=86 y=21
+11:42:16.818 | OBJECT_MOVE → itemIndex=2 x=1 y=22
+11:42:16.819 | OBJECT_MOVE → itemIndex=3 x=6 y=23
+11:42:16.819 | OBJECT_MOVE → itemIndex=4 x=54 y=24
+11:42:16.865 | INPUT → key=LeftArrow playerX=55 playerY=15
+11:42:16.865 | PLAYER_MOVED → x=54 y=15
+11:42:16.922 | INPUT → key=LeftArrow playerX=54 playerY=15
+11:42:16.923 | PLAYER_MOVED → x=53 y=15
+11:42:16.974 | INPUT → key=LeftArrow playerX=53 playerY=15
+11:42:16.975 | PLAYER_MOVED → x=52 y=15
+11:42:16.975 | OBJECT_MOVE → itemIndex=0 x=31 y=10
+11:42:16.975 | OBJECT_MOVE → itemIndex=1 x=86 y=22
+11:42:16.975 | OBJECT_MOVE → itemIndex=2 x=1 y=23
+11:42:16.976 | OBJECT_MOVE → itemIndex=3 x=6 y=24
+11:42:16.976 | OBJECT_MOVE → itemIndex=4 x=54 y=25
+11:42:17.031 | INPUT → key=LeftArrow playerX=52 playerY=15
+11:42:17.032 | PLAYER_MOVED → x=51 y=15
+11:42:17.072 | INPUT → key=LeftArrow playerX=51 playerY=15
+11:42:17.073 | PLAYER_MOVED → x=50 y=15
+11:42:17.122 | INPUT → key=LeftArrow playerX=50 playerY=15
+11:42:17.123 | PLAYER_MOVED → x=49 y=15
+11:42:17.123 | OBJECT_MOVE → itemIndex=0 x=31 y=11
+11:42:17.124 | OBJECT_MOVE → itemIndex=1 x=86 y=23
+11:42:17.124 | OBJECT_MOVE → itemIndex=2 x=1 y=24
+11:42:17.124 | OBJECT_MOVE → itemIndex=3 x=6 y=25
+11:42:17.125 | OBJECT_MOVE → itemIndex=4 x=54 y=26
+11:42:17.157 | INPUT → key=LeftArrow playerX=49 playerY=15
+11:42:17.158 | PLAYER_MOVED → x=48 y=15
+11:42:17.204 | INPUT → key=LeftArrow playerX=48 playerY=15
+11:42:17.205 | PLAYER_MOVED → x=47 y=15
+11:42:17.242 | INPUT → key=LeftArrow playerX=47 playerY=15
+11:42:17.242 | PLAYER_MOVED → x=46 y=15
+11:42:17.243 | OBJECT_MOVE → itemIndex=0 x=31 y=12
+11:42:17.243 | OBJECT_MOVE → itemIndex=1 x=86 y=24
+11:42:17.243 | OBJECT_MOVE → itemIndex=2 x=1 y=25
+11:42:17.244 | OBJECT_MOVE → itemIndex=3 x=6 y=26
+11:42:17.244 | OBJECT_MOVE → itemIndex=4 x=54 y=27
+11:42:17.289 | INPUT → key=LeftArrow playerX=46 playerY=15
+11:42:17.290 | PLAYER_MOVED → x=45 y=15
+11:42:17.335 | INPUT → key=LeftArrow playerX=45 playerY=15
+11:42:17.336 | PLAYER_MOVED → x=44 y=15
+11:42:17.383 | INPUT → key=LeftArrow playerX=44 playerY=15
+11:42:17.384 | PLAYER_MOVED → x=43 y=15
+11:42:17.385 | OBJECT_MOVE → itemIndex=0 x=31 y=13
+11:42:17.385 | OBJECT_MOVE → itemIndex=1 x=86 y=25
+11:42:17.386 | OBJECT_MOVE → itemIndex=2 x=1 y=26
+11:42:17.386 | OBJECT_MOVE → itemIndex=3 x=6 y=27
+11:42:17.386 | OBJECT_MOVE → itemIndex=4 x=54 y=28
+11:42:17.431 | INPUT → key=LeftArrow playerX=43 playerY=15
+11:42:17.431 | PLAYER_MOVED → x=42 y=15
+11:42:17.472 | INPUT → key=LeftArrow playerX=42 playerY=15
+11:42:17.473 | PLAYER_MOVED → x=41 y=15
+11:42:17.520 | INPUT → key=LeftArrow playerX=41 playerY=15
+11:42:17.520 | PLAYER_MOVED → x=40 y=15
+11:42:17.520 | OBJECT_MOVE → itemIndex=0 x=31 y=14
+11:42:17.521 | OBJECT_MOVE → itemIndex=1 x=86 y=26
+11:42:17.521 | OBJECT_MOVE → itemIndex=2 x=1 y=27
+11:42:17.521 | OBJECT_MOVE → itemIndex=3 x=6 y=28
+11:42:17.521 | OBJECT_MOVE → itemIndex=4 x=54 y=29
+11:42:17.568 | INPUT → key=LeftArrow playerX=40 playerY=15
+11:42:17.572 | PLAYER_MOVED → x=39 y=15
+11:42:17.614 | INPUT → key=LeftArrow playerX=39 playerY=15
+11:42:17.614 | PLAYER_MOVED → x=38 y=15
+11:42:17.658 | INPUT → key=LeftArrow playerX=38 playerY=15
+11:42:17.659 | PLAYER_MOVED → x=37 y=15
+11:42:17.659 | OBJECT_MOVE → itemIndex=0 x=31 y=15
+11:42:17.659 | OBJECT_MOVE → itemIndex=1 x=86 y=27
+11:42:17.660 | OBJECT_MOVE → itemIndex=2 x=1 y=28
+11:42:17.660 | OBJECT_MOVE → itemIndex=3 x=6 y=29
+11:42:17.661 | UPDATE → itemSpawned x=78 y=0
+11:42:17.704 | INPUT → key=LeftArrow playerX=37 playerY=15
+11:42:17.704 | PLAYER_MOVED → x=36 y=15
+11:42:17.738 | INPUT → key=LeftArrow playerX=36 playerY=15
+11:42:17.738 | PLAYER_MOVED → x=35 y=15
+11:42:17.788 | INPUT → key=LeftArrow playerX=35 playerY=15
+11:42:17.788 | PLAYER_MOVED → x=34 y=15
+11:42:17.789 | OBJECT_MOVE → itemIndex=0 x=31 y=16
+11:42:17.789 | OBJECT_MOVE → itemIndex=1 x=86 y=28
+11:42:17.789 | OBJECT_MOVE → itemIndex=2 x=1 y=29
+11:42:17.789 | UPDATE → itemSpawned x=1 y=0
+11:42:17.790 | OBJECT_MOVE → itemIndex=4 x=78 y=1
+11:42:17.841 | INPUT → key=LeftArrow playerX=34 playerY=15
+11:42:17.842 | PLAYER_MOVED → x=33 y=15
+11:42:17.889 | INPUT → key=LeftArrow playerX=33 playerY=15
+11:42:17.890 | PLAYER_MOVED → x=32 y=15
+11:42:17.942 | INPUT → key=LeftArrow playerX=32 playerY=15
+11:42:17.943 | PLAYER_MOVED → x=31 y=15
+11:42:17.943 | OBJECT_MOVE → itemIndex=0 x=31 y=17
+11:42:17.944 | OBJECT_MOVE → itemIndex=1 x=86 y=29
+11:42:17.944 | UPDATE → itemSpawned x=116 y=0
+11:42:17.944 | OBJECT_MOVE → itemIndex=3 x=1 y=1
+11:42:17.945 | OBJECT_MOVE → itemIndex=4 x=78 y=2
+11:42:17.987 | INPUT → key=LeftArrow playerX=31 playerY=15
+11:42:17.988 | PLAYER_MOVED → x=30 y=15
+11:42:18.036 | INPUT → key=LeftArrow playerX=30 playerY=15
+11:42:18.037 | PLAYER_MOVED → x=29 y=15
+11:42:18.083 | INPUT → key=LeftArrow playerX=29 playerY=15
+11:42:18.084 | PLAYER_MOVED → x=28 y=15
+11:42:18.084 | OBJECT_MOVE → itemIndex=0 x=31 y=18
+11:42:18.085 | UPDATE → itemSpawned x=55 y=0
+11:42:18.085 | OBJECT_MOVE → itemIndex=2 x=116 y=1
+11:42:18.085 | OBJECT_MOVE → itemIndex=3 x=1 y=2
+11:42:18.086 | OBJECT_MOVE → itemIndex=4 x=78 y=3
+11:42:18.131 | INPUT → key=LeftArrow playerX=28 playerY=15
+11:42:18.132 | PLAYER_MOVED → x=27 y=15
+11:42:18.179 | INPUT → key=LeftArrow playerX=27 playerY=15
+11:42:18.180 | PLAYER_MOVED → x=26 y=15
+11:42:18.225 | INPUT → key=LeftArrow playerX=26 playerY=15
+11:42:18.225 | PLAYER_MOVED → x=25 y=15
+11:42:18.225 | OBJECT_MOVE → itemIndex=0 x=31 y=19
+11:42:18.226 | OBJECT_MOVE → itemIndex=1 x=55 y=1
+11:42:18.227 | OBJECT_MOVE → itemIndex=2 x=116 y=2
+11:42:18.227 | OBJECT_MOVE → itemIndex=3 x=1 y=3
+11:42:18.228 | OBJECT_MOVE → itemIndex=4 x=78 y=4
+11:42:18.275 | INPUT → key=LeftArrow playerX=25 playerY=15
+11:42:18.275 | PLAYER_MOVED → x=24 y=15
+11:42:18.322 | INPUT → key=LeftArrow playerX=24 playerY=15
+11:42:18.322 | PLAYER_MOVED → x=23 y=15
+11:42:18.357 | INPUT → key=LeftArrow playerX=23 playerY=15
+11:42:18.358 | PLAYER_MOVED → x=22 y=15
+11:42:18.359 | OBJECT_MOVE → itemIndex=0 x=31 y=20
+11:42:18.359 | OBJECT_MOVE → itemIndex=1 x=55 y=2
+11:42:18.359 | OBJECT_MOVE → itemIndex=2 x=116 y=3
+11:42:18.360 | OBJECT_MOVE → itemIndex=3 x=1 y=4
+11:42:18.360 | OBJECT_MOVE → itemIndex=4 x=78 y=5
+11:42:18.404 | INPUT → key=LeftArrow playerX=22 playerY=15
+11:42:18.405 | PLAYER_MOVED → x=21 y=15
+11:42:18.452 | INPUT → key=LeftArrow playerX=21 playerY=15
+11:42:18.453 | PLAYER_MOVED → x=20 y=15
+11:42:18.498 | INPUT → key=LeftArrow playerX=20 playerY=15
+11:42:18.498 | PLAYER_MOVED → x=19 y=15
+11:42:18.499 | OBJECT_MOVE → itemIndex=0 x=31 y=21
+11:42:18.499 | OBJECT_MOVE → itemIndex=1 x=55 y=3
+11:42:18.500 | OBJECT_MOVE → itemIndex=2 x=116 y=4
+11:42:18.501 | OBJECT_MOVE → itemIndex=3 x=1 y=5
+11:42:18.502 | OBJECT_MOVE → itemIndex=4 x=78 y=6
+11:42:18.545 | INPUT → key=LeftArrow playerX=19 playerY=15
+11:42:18.546 | PLAYER_MOVED → x=18 y=15
+11:42:18.593 | INPUT → key=LeftArrow playerX=18 playerY=15
+11:42:18.597 | PLAYER_MOVED → x=17 y=15
+11:42:18.641 | INPUT → key=LeftArrow playerX=17 playerY=15
+11:42:18.641 | PLAYER_MOVED → x=16 y=15
+11:42:18.642 | OBJECT_MOVE → itemIndex=0 x=31 y=22
+11:42:18.642 | OBJECT_MOVE → itemIndex=1 x=55 y=4
+11:42:18.643 | OBJECT_MOVE → itemIndex=2 x=116 y=5
+11:42:18.643 | OBJECT_MOVE → itemIndex=3 x=1 y=6
+11:42:18.643 | OBJECT_MOVE → itemIndex=4 x=78 y=7
+11:42:18.687 | INPUT → key=LeftArrow playerX=16 playerY=15
+11:42:18.687 | PLAYER_MOVED → x=15 y=15
+11:42:18.721 | INPUT → key=LeftArrow playerX=15 playerY=15
+11:42:18.722 | PLAYER_MOVED → x=14 y=15
+11:42:18.758 | OBJECT_MOVE → itemIndex=0 x=31 y=23
+11:42:18.759 | OBJECT_MOVE → itemIndex=1 x=55 y=5
+11:42:18.760 | OBJECT_MOVE → itemIndex=2 x=116 y=6
+11:42:18.761 | OBJECT_MOVE → itemIndex=3 x=1 y=7
+11:42:18.761 | OBJECT_MOVE → itemIndex=4 x=78 y=8
+11:42:18.888 | OBJECT_MOVE → itemIndex=0 x=31 y=24
+11:42:18.889 | OBJECT_MOVE → itemIndex=1 x=55 y=6
+11:42:18.889 | OBJECT_MOVE → itemIndex=2 x=116 y=7
+11:42:18.891 | OBJECT_MOVE → itemIndex=3 x=1 y=8
+11:42:18.891 | OBJECT_MOVE → itemIndex=4 x=78 y=9
+11:42:19.022 | OBJECT_MOVE → itemIndex=0 x=31 y=25
+11:42:19.023 | OBJECT_MOVE → itemIndex=1 x=55 y=7
+11:42:19.023 | OBJECT_MOVE → itemIndex=2 x=116 y=8
+11:42:19.024 | OBJECT_MOVE → itemIndex=3 x=1 y=9
+11:42:19.024 | OBJECT_MOVE → itemIndex=4 x=78 y=10
+11:42:19.158 | OBJECT_MOVE → itemIndex=0 x=31 y=26
+11:42:19.158 | OBJECT_MOVE → itemIndex=1 x=55 y=8
+11:42:19.158 | OBJECT_MOVE → itemIndex=2 x=116 y=9
+11:42:19.159 | OBJECT_MOVE → itemIndex=3 x=1 y=10
+11:42:19.159 | OBJECT_MOVE → itemIndex=4 x=78 y=11
+11:42:19.238 | INPUT → key=LeftArrow playerX=14 playerY=15
+11:42:19.239 | PLAYER_MOVED → x=13 y=15
+11:42:19.286 | OBJECT_MOVE → itemIndex=0 x=31 y=27
+11:42:19.287 | OBJECT_MOVE → itemIndex=1 x=55 y=9
+11:42:19.287 | OBJECT_MOVE → itemIndex=2 x=116 y=10
+11:42:19.287 | OBJECT_MOVE → itemIndex=3 x=1 y=11
+11:42:19.288 | OBJECT_MOVE → itemIndex=4 x=78 y=12
+11:42:19.404 | OBJECT_MOVE → itemIndex=0 x=31 y=28
+11:42:19.430 | OBJECT_MOVE → itemIndex=1 x=55 y=10
+11:42:19.430 | OBJECT_MOVE → itemIndex=2 x=116 y=11
+11:42:19.431 | OBJECT_MOVE → itemIndex=3 x=1 y=12
+11:42:19.431 | OBJECT_MOVE → itemIndex=4 x=78 y=13
+11:42:19.557 | OBJECT_MOVE → itemIndex=0 x=31 y=29
+11:42:19.590 | OBJECT_MOVE → itemIndex=1 x=55 y=11
+11:42:19.590 | OBJECT_MOVE → itemIndex=2 x=116 y=12
+11:42:19.591 | OBJECT_MOVE → itemIndex=3 x=1 y=13
+11:42:19.591 | OBJECT_MOVE → itemIndex=4 x=78 y=14
+11:42:19.721 | UPDATE → itemSpawned x=107 y=0
+11:42:19.756 | OBJECT_MOVE → itemIndex=1 x=55 y=12
+11:42:19.757 | OBJECT_MOVE → itemIndex=2 x=116 y=13
+11:42:19.757 | OBJECT_MOVE → itemIndex=3 x=1 y=14
+11:42:19.758 | OBJECT_MOVE → itemIndex=4 x=78 y=15
+11:42:19.805 | INPUT → key=LeftArrow playerX=13 playerY=15
+11:42:19.806 | PLAYER_MOVED → x=12 y=15
+11:42:19.853 | INPUT → key=LeftArrow playerX=12 playerY=15
+11:42:19.854 | PLAYER_MOVED → x=11 y=15
+11:42:19.900 | INPUT → key=LeftArrow playerX=11 playerY=15
+11:42:19.901 | PLAYER_MOVED → x=10 y=15
+11:42:19.907 | OBJECT_MOVE → itemIndex=0 x=107 y=1
+11:42:19.908 | OBJECT_MOVE → itemIndex=1 x=55 y=13
+11:42:19.915 | OBJECT_MOVE → itemIndex=2 x=116 y=14
+11:42:19.916 | OBJECT_MOVE → itemIndex=3 x=1 y=15
+11:42:19.916 | OBJECT_MOVE → itemIndex=4 x=78 y=16
+11:42:19.963 | INPUT → key=LeftArrow playerX=10 playerY=15
+11:42:19.963 | PLAYER_MOVED → x=9 y=15
+11:42:20.011 | INPUT → key=LeftArrow playerX=9 playerY=15
+11:42:20.012 | PLAYER_MOVED → x=8 y=15
+11:42:20.053 | INPUT → key=LeftArrow playerX=8 playerY=15
+11:42:20.054 | PLAYER_MOVED → x=7 y=15
+11:42:20.054 | OBJECT_MOVE → itemIndex=0 x=107 y=2
+11:42:20.059 | OBJECT_MOVE → itemIndex=1 x=55 y=14
+11:42:20.062 | OBJECT_MOVE → itemIndex=2 x=116 y=15
+11:42:20.069 | OBJECT_MOVE → itemIndex=3 x=1 y=16
+11:42:20.070 | OBJECT_MOVE → itemIndex=4 x=78 y=17
+11:42:20.132 | INPUT → key=LeftArrow playerX=7 playerY=15
+11:42:20.132 | PLAYER_MOVED → x=6 y=15
+11:42:20.167 | INPUT → key=LeftArrow playerX=6 playerY=15
+11:42:20.167 | PLAYER_MOVED → x=5 y=15
+11:42:20.222 | INPUT → key=LeftArrow playerX=5 playerY=15
+11:42:20.223 | PLAYER_MOVED → x=4 y=15
+11:42:20.224 | OBJECT_MOVE → itemIndex=0 x=107 y=3
+11:42:20.224 | OBJECT_MOVE → itemIndex=1 x=55 y=15
+11:42:20.225 | OBJECT_MOVE → itemIndex=2 x=116 y=16
+11:42:20.226 | OBJECT_MOVE → itemIndex=3 x=1 y=17
+11:42:20.226 | OBJECT_MOVE → itemIndex=4 x=78 y=18
+11:42:20.269 | INPUT → key=LeftArrow playerX=4 playerY=15
+11:42:20.269 | PLAYER_MOVED → x=3 y=15
+11:42:20.316 | INPUT → key=LeftArrow playerX=3 playerY=15
+11:42:20.316 | PLAYER_MOVED → x=2 y=15
+11:42:20.363 | INPUT → key=LeftArrow playerX=2 playerY=15
+11:42:20.364 | PLAYER_MOVED → x=1 y=15
+11:42:20.364 | OBJECT_MOVE → itemIndex=0 x=107 y=4
+11:42:20.364 | OBJECT_MOVE → itemIndex=1 x=55 y=16
+11:42:20.365 | OBJECT_MOVE → itemIndex=2 x=116 y=17
+11:42:20.365 | OBJECT_MOVE → itemIndex=3 x=1 y=18
+11:42:20.365 | OBJECT_MOVE → itemIndex=4 x=78 y=19
+11:42:20.435 | INPUT → key=LeftArrow playerX=1 playerY=15
+11:42:20.435 | PLAYER_MOVED → x=0 y=15
+11:42:20.483 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.483 | PLAYER_MOVED → x=0 y=15
+11:42:20.521 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.522 | PLAYER_MOVED → x=0 y=15
+11:42:20.522 | OBJECT_MOVE → itemIndex=0 x=107 y=5
+11:42:20.523 | OBJECT_MOVE → itemIndex=1 x=55 y=17
+11:42:20.523 | OBJECT_MOVE → itemIndex=2 x=116 y=18
+11:42:20.524 | OBJECT_MOVE → itemIndex=3 x=1 y=19
+11:42:20.524 | OBJECT_MOVE → itemIndex=4 x=78 y=20
+11:42:20.568 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.568 | PLAYER_MOVED → x=0 y=15
+11:42:20.616 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.616 | PLAYER_MOVED → x=0 y=15
+11:42:20.649 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.649 | PLAYER_MOVED → x=0 y=15
+11:42:20.650 | OBJECT_MOVE → itemIndex=0 x=107 y=6
+11:42:20.650 | OBJECT_MOVE → itemIndex=1 x=55 y=18
+11:42:20.650 | OBJECT_MOVE → itemIndex=2 x=116 y=19
+11:42:20.651 | OBJECT_MOVE → itemIndex=3 x=1 y=20
+11:42:20.651 | OBJECT_MOVE → itemIndex=4 x=78 y=21
+11:42:20.697 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.698 | PLAYER_MOVED → x=0 y=15
+11:42:20.742 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.743 | PLAYER_MOVED → x=0 y=15
+11:42:20.787 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.788 | PLAYER_MOVED → x=0 y=15
+11:42:20.788 | OBJECT_MOVE → itemIndex=0 x=107 y=7
+11:42:20.789 | OBJECT_MOVE → itemIndex=1 x=55 y=19
+11:42:20.790 | OBJECT_MOVE → itemIndex=2 x=116 y=20
+11:42:20.790 | OBJECT_MOVE → itemIndex=3 x=1 y=21
+11:42:20.790 | OBJECT_MOVE → itemIndex=4 x=78 y=22
+11:42:20.842 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.843 | PLAYER_MOVED → x=0 y=15
+11:42:20.888 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.888 | PLAYER_MOVED → x=0 y=15
+11:42:20.934 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.934 | PLAYER_MOVED → x=0 y=15
+11:42:20.934 | OBJECT_MOVE → itemIndex=0 x=107 y=8
+11:42:20.935 | OBJECT_MOVE → itemIndex=1 x=55 y=20
+11:42:20.935 | OBJECT_MOVE → itemIndex=2 x=116 y=21
+11:42:20.936 | OBJECT_MOVE → itemIndex=3 x=1 y=22
+11:42:20.936 | OBJECT_MOVE → itemIndex=4 x=78 y=23
+11:42:20.984 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:20.984 | PLAYER_MOVED → x=0 y=15
+11:42:21.019 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:21.020 | PLAYER_MOVED → x=0 y=15
+11:42:21.068 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:21.068 | PLAYER_MOVED → x=0 y=15
+11:42:21.069 | OBJECT_MOVE → itemIndex=0 x=107 y=9
+11:42:21.070 | OBJECT_MOVE → itemIndex=1 x=55 y=21
+11:42:21.070 | OBJECT_MOVE → itemIndex=2 x=116 y=22
+11:42:21.071 | OBJECT_MOVE → itemIndex=3 x=1 y=23
+11:42:21.071 | OBJECT_MOVE → itemIndex=4 x=78 y=24
+11:42:21.122 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:21.122 | PLAYER_MOVED → x=0 y=15
+11:42:21.170 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:21.171 | PLAYER_MOVED → x=0 y=15
+11:42:21.218 | INPUT → key=LeftArrow playerX=0 playerY=15
+11:42:21.218 | PLAYER_MOVED → x=0 y=15
+11:42:21.219 | OBJECT_MOVE → itemIndex=0 x=107 y=10
+11:42:21.219 | OBJECT_MOVE → itemIndex=1 x=55 y=22
+11:42:21.220 | OBJECT_MOVE → itemIndex=2 x=116 y=23
+11:42:21.220 | OBJECT_MOVE → itemIndex=3 x=1 y=24
+11:42:21.220 | OBJECT_MOVE → itemIndex=4 x=78 y=25
+11:42:21.265 | INPUT → key=RightArrow playerX=0 playerY=15
+11:42:21.266 | PLAYER_MOVED → x=1 y=15
+11:42:21.312 | INPUT → key=RightArrow playerX=1 playerY=15
+11:42:21.312 | PLAYER_MOVED → x=2 y=15
+11:42:21.358 | INPUT → key=RightArrow playerX=2 playerY=15
+11:42:21.359 | PLAYER_MOVED → x=3 y=15
+11:42:21.359 | OBJECT_MOVE → itemIndex=0 x=107 y=11
+11:42:21.360 | OBJECT_MOVE → itemIndex=1 x=55 y=23
+11:42:21.360 | OBJECT_MOVE → itemIndex=2 x=116 y=24
+11:42:21.360 | OBJECT_MOVE → itemIndex=3 x=1 y=25
+11:42:21.360 | OBJECT_MOVE → itemIndex=4 x=78 y=26
+11:42:21.405 | INPUT → key=RightArrow playerX=3 playerY=15
+11:42:21.406 | PLAYER_MOVED → x=4 y=15
+11:42:21.452 | INPUT → key=RightArrow playerX=4 playerY=15
+11:42:21.453 | PLAYER_MOVED → x=5 y=15
+11:42:21.499 | INPUT → key=RightArrow playerX=5 playerY=15
+11:42:21.499 | PLAYER_MOVED → x=6 y=15
+11:42:21.500 | OBJECT_MOVE → itemIndex=0 x=107 y=12
+11:42:21.500 | OBJECT_MOVE → itemIndex=1 x=55 y=24
+11:42:21.501 | OBJECT_MOVE → itemIndex=2 x=116 y=25
+11:42:21.501 | OBJECT_MOVE → itemIndex=3 x=1 y=26
+11:42:21.501 | OBJECT_MOVE → itemIndex=4 x=78 y=27
+11:42:21.537 | INPUT → key=RightArrow playerX=6 playerY=15
+11:42:21.538 | PLAYER_MOVED → x=7 y=15
+11:42:21.585 | INPUT → key=RightArrow playerX=7 playerY=15
+11:42:21.591 | PLAYER_MOVED → x=8 y=15
+11:42:21.638 | INPUT → key=RightArrow playerX=8 playerY=15
+11:42:21.639 | PLAYER_MOVED → x=9 y=15
+11:42:21.639 | OBJECT_MOVE → itemIndex=0 x=107 y=13
+11:42:21.640 | OBJECT_MOVE → itemIndex=1 x=55 y=25
+11:42:21.640 | OBJECT_MOVE → itemIndex=2 x=116 y=26
+11:42:21.640 | OBJECT_MOVE → itemIndex=3 x=1 y=27
+11:42:21.641 | OBJECT_MOVE → itemIndex=4 x=78 y=28
+11:42:21.683 | INPUT → key=RightArrow playerX=9 playerY=15
+11:42:21.684 | PLAYER_MOVED → x=10 y=15
+11:42:21.722 | INPUT → key=RightArrow playerX=10 playerY=15
+11:42:21.722 | PLAYER_MOVED → x=11 y=15
+11:42:21.768 | INPUT → key=RightArrow playerX=11 playerY=15
+11:42:21.769 | PLAYER_MOVED → x=12 y=15
+11:42:21.769 | OBJECT_MOVE → itemIndex=0 x=107 y=14
+11:42:21.769 | OBJECT_MOVE → itemIndex=1 x=55 y=26
+11:42:21.769 | OBJECT_MOVE → itemIndex=2 x=116 y=27
+11:42:21.769 | OBJECT_MOVE → itemIndex=3 x=1 y=28
+11:42:21.770 | OBJECT_MOVE → itemIndex=4 x=78 y=29
+11:42:21.816 | INPUT → key=RightArrow playerX=12 playerY=15
+11:42:21.816 | PLAYER_MOVED → x=13 y=15
+11:42:21.897 | OBJECT_MOVE → itemIndex=0 x=107 y=15
+11:42:21.897 | OBJECT_MOVE → itemIndex=1 x=55 y=27
+11:42:21.898 | OBJECT_MOVE → itemIndex=2 x=116 y=28
+11:42:21.898 | OBJECT_MOVE → itemIndex=3 x=1 y=29
+11:42:21.899 | UPDATE → itemSpawned x=114 y=0
+11:42:22.022 | OBJECT_MOVE → itemIndex=0 x=107 y=16
+11:42:22.023 | OBJECT_MOVE → itemIndex=1 x=55 y=28
+11:42:22.023 | OBJECT_MOVE → itemIndex=2 x=116 y=29
+11:42:22.024 | UPDATE → itemSpawned x=53 y=0
+11:42:22.024 | OBJECT_MOVE → itemIndex=4 x=114 y=1
+11:42:22.142 | OBJECT_MOVE → itemIndex=0 x=107 y=17
+11:42:22.143 | OBJECT_MOVE → itemIndex=1 x=55 y=29
+11:42:22.143 | UPDATE → itemSpawned x=43 y=0
+11:42:22.144 | OBJECT_MOVE → itemIndex=3 x=53 y=1
+11:42:22.144 | OBJECT_MOVE → itemIndex=4 x=114 y=2
+11:42:22.258 | INPUT → key=RightArrow playerX=13 playerY=15
+11:42:22.258 | PLAYER_MOVED → x=14 y=15
+11:42:22.259 | OBJECT_MOVE → itemIndex=0 x=107 y=18
+11:42:22.259 | UPDATE → itemSpawned x=39 y=0
+11:42:22.259 | OBJECT_MOVE → itemIndex=2 x=43 y=1
+11:42:22.260 | OBJECT_MOVE → itemIndex=3 x=53 y=2
+11:42:22.260 | OBJECT_MOVE → itemIndex=4 x=114 y=3
+11:42:22.305 | INPUT → key=RightArrow playerX=14 playerY=15
+11:42:22.306 | PLAYER_MOVED → x=15 y=15
+11:42:22.342 | INPUT → key=RightArrow playerX=15 playerY=15
+11:42:22.342 | PLAYER_MOVED → x=16 y=15
+11:42:22.388 | INPUT → key=RightArrow playerX=16 playerY=15
+11:42:22.389 | PLAYER_MOVED → x=17 y=15
+11:42:22.390 | OBJECT_MOVE → itemIndex=0 x=107 y=19
+11:42:22.390 | OBJECT_MOVE → itemIndex=1 x=39 y=1
+11:42:22.390 | OBJECT_MOVE → itemIndex=2 x=43 y=2
+11:42:22.391 | OBJECT_MOVE → itemIndex=3 x=53 y=3
+11:42:22.391 | OBJECT_MOVE → itemIndex=4 x=114 y=4
+11:42:22.435 | INPUT → key=RightArrow playerX=17 playerY=15
+11:42:22.439 | PLAYER_MOVED → x=18 y=15
+11:42:22.482 | INPUT → key=RightArrow playerX=18 playerY=15
+11:42:22.483 | PLAYER_MOVED → x=19 y=15
+11:42:22.530 | INPUT → key=RightArrow playerX=19 playerY=15
+11:42:22.530 | PLAYER_MOVED → x=20 y=15
+11:42:22.530 | OBJECT_MOVE → itemIndex=0 x=107 y=20
+11:42:22.531 | OBJECT_MOVE → itemIndex=1 x=39 y=2
+11:42:22.532 | OBJECT_MOVE → itemIndex=2 x=43 y=3
+11:42:22.532 | OBJECT_MOVE → itemIndex=3 x=53 y=4
+11:42:22.533 | OBJECT_MOVE → itemIndex=4 x=114 y=5
+11:42:22.578 | INPUT → key=RightArrow playerX=20 playerY=15
+11:42:22.578 | PLAYER_MOVED → x=21 y=15
+11:42:22.624 | INPUT → key=RightArrow playerX=21 playerY=15
+11:42:22.625 | PLAYER_MOVED → x=22 y=15
+11:42:22.672 | INPUT → key=RightArrow playerX=22 playerY=15
+11:42:22.673 | PLAYER_MOVED → x=23 y=15
+11:42:22.674 | OBJECT_MOVE → itemIndex=0 x=107 y=21
+11:42:22.674 | OBJECT_MOVE → itemIndex=1 x=39 y=3
+11:42:22.674 | OBJECT_MOVE → itemIndex=2 x=43 y=4
+11:42:22.674 | OBJECT_MOVE → itemIndex=3 x=53 y=5
+11:42:22.674 | OBJECT_MOVE → itemIndex=4 x=114 y=6
+11:42:22.720 | INPUT → key=RightArrow playerX=23 playerY=15
+11:42:22.721 | PLAYER_MOVED → x=24 y=15
+11:42:22.767 | INPUT → key=RightArrow playerX=24 playerY=15
+11:42:22.769 | PLAYER_MOVED → x=25 y=15
+11:42:22.818 | INPUT → key=RightArrow playerX=25 playerY=15
+11:42:22.818 | PLAYER_MOVED → x=26 y=15
+11:42:22.818 | OBJECT_MOVE → itemIndex=0 x=107 y=22
+11:42:22.819 | OBJECT_MOVE → itemIndex=1 x=39 y=4
+11:42:22.819 | OBJECT_MOVE → itemIndex=2 x=43 y=5
+11:42:22.819 | OBJECT_MOVE → itemIndex=3 x=53 y=6
+11:42:22.820 | OBJECT_MOVE → itemIndex=4 x=114 y=7
+11:42:22.863 | INPUT → key=RightArrow playerX=26 playerY=15
+11:42:22.864 | PLAYER_MOVED → x=27 y=15
+11:42:22.912 | INPUT → key=RightArrow playerX=27 playerY=15
+11:42:22.913 | PLAYER_MOVED → x=28 y=15
+11:42:22.958 | INPUT → key=RightArrow playerX=28 playerY=15
+11:42:22.959 | PLAYER_MOVED → x=29 y=15
+11:42:22.959 | OBJECT_MOVE → itemIndex=0 x=107 y=23
+11:42:22.960 | OBJECT_MOVE → itemIndex=1 x=39 y=5
+11:42:22.960 | OBJECT_MOVE → itemIndex=2 x=43 y=6
+11:42:22.960 | OBJECT_MOVE → itemIndex=3 x=53 y=7
+11:42:22.961 | OBJECT_MOVE → itemIndex=4 x=114 y=8
+11:42:23.003 | INPUT → key=RightArrow playerX=29 playerY=15
+11:42:23.005 | PLAYER_MOVED → x=30 y=15
+11:42:23.042 | INPUT → key=RightArrow playerX=30 playerY=15
+11:42:23.042 | PLAYER_MOVED → x=31 y=15
+11:42:23.092 | INPUT → key=RightArrow playerX=31 playerY=15
+11:42:23.093 | PLAYER_MOVED → x=32 y=15
+11:42:23.093 | OBJECT_MOVE → itemIndex=0 x=107 y=24
+11:42:23.094 | OBJECT_MOVE → itemIndex=1 x=39 y=6
+11:42:23.094 | OBJECT_MOVE → itemIndex=2 x=43 y=7
+11:42:23.094 | OBJECT_MOVE → itemIndex=3 x=53 y=8
+11:42:23.095 | OBJECT_MOVE → itemIndex=4 x=114 y=9
+11:42:23.143 | INPUT → key=RightArrow playerX=32 playerY=15
+11:42:23.145 | PLAYER_MOVED → x=33 y=15
+11:42:23.188 | INPUT → key=RightArrow playerX=33 playerY=15
+11:42:23.189 | PLAYER_MOVED → x=34 y=15
+11:42:23.241 | INPUT → key=RightArrow playerX=34 playerY=15
+11:42:23.242 | PLAYER_MOVED → x=35 y=15
+11:42:23.242 | OBJECT_MOVE → itemIndex=0 x=107 y=25
+11:42:23.242 | OBJECT_MOVE → itemIndex=1 x=39 y=7
+11:42:23.243 | OBJECT_MOVE → itemIndex=2 x=43 y=8
+11:42:23.243 | OBJECT_MOVE → itemIndex=3 x=53 y=9
+11:42:23.243 | OBJECT_MOVE → itemIndex=4 x=114 y=10
+11:42:23.288 | INPUT → key=RightArrow playerX=35 playerY=15
+11:42:23.289 | PLAYER_MOVED → x=36 y=15
+11:42:23.323 | INPUT → key=RightArrow playerX=36 playerY=15
+11:42:23.326 | PLAYER_MOVED → x=37 y=15
+11:42:23.370 | INPUT → key=RightArrow playerX=37 playerY=15
+11:42:23.371 | PLAYER_MOVED → x=38 y=15
+11:42:23.372 | OBJECT_MOVE → itemIndex=0 x=107 y=26
+11:42:23.372 | OBJECT_MOVE → itemIndex=1 x=39 y=8
+11:42:23.372 | OBJECT_MOVE → itemIndex=2 x=43 y=9
+11:42:23.373 | OBJECT_MOVE → itemIndex=3 x=53 y=10
+11:42:23.373 | OBJECT_MOVE → itemIndex=4 x=114 y=11
+11:42:23.416 | INPUT → key=RightArrow playerX=38 playerY=15
+11:42:23.417 | PLAYER_MOVED → x=39 y=15
+11:42:23.449 | INPUT → key=RightArrow playerX=39 playerY=15
+11:42:23.449 | PLAYER_MOVED → x=40 y=15
+11:42:23.496 | INPUT → key=RightArrow playerX=40 playerY=15
+11:42:23.496 | PLAYER_MOVED → x=41 y=15
+11:42:23.497 | OBJECT_MOVE → itemIndex=0 x=107 y=27
+11:42:23.497 | OBJECT_MOVE → itemIndex=1 x=39 y=9
+11:42:23.497 | OBJECT_MOVE → itemIndex=2 x=43 y=10
+11:42:23.498 | OBJECT_MOVE → itemIndex=3 x=53 y=11
+11:42:23.498 | OBJECT_MOVE → itemIndex=4 x=114 y=12
+11:42:23.541 | INPUT → key=RightArrow playerX=41 playerY=15
+11:42:23.542 | PLAYER_MOVED → x=42 y=15
+11:42:23.587 | INPUT → key=RightArrow playerX=42 playerY=15
+11:42:23.587 | PLAYER_MOVED → x=43 y=15
+11:42:23.622 | INPUT → key=RightArrow playerX=43 playerY=15
+11:42:23.622 | PLAYER_MOVED → x=44 y=15
+11:42:23.623 | OBJECT_MOVE → itemIndex=0 x=107 y=28
+11:42:23.623 | OBJECT_MOVE → itemIndex=1 x=39 y=10
+11:42:23.624 | OBJECT_MOVE → itemIndex=2 x=43 y=11
+11:42:23.624 | OBJECT_MOVE → itemIndex=3 x=53 y=12
+11:42:23.625 | OBJECT_MOVE → itemIndex=4 x=114 y=13
+11:42:23.750 | OBJECT_MOVE → itemIndex=0 x=107 y=29
+11:42:23.751 | OBJECT_MOVE → itemIndex=1 x=39 y=11
+11:42:23.751 | OBJECT_MOVE → itemIndex=2 x=43 y=12
+11:42:23.752 | OBJECT_MOVE → itemIndex=3 x=53 y=13
+11:42:23.752 | OBJECT_MOVE → itemIndex=4 x=114 y=14
+11:42:23.796 | INPUT → key=LeftArrow playerX=44 playerY=15
+11:42:23.796 | PLAYER_MOVED → x=43 y=15
+11:42:23.891 | UPDATE → itemSpawned x=37 y=0
+11:42:23.891 | OBJECT_MOVE → itemIndex=1 x=39 y=12
+11:42:23.891 | OBJECT_MOVE → itemIndex=2 x=43 y=13
+11:42:23.892 | OBJECT_MOVE → itemIndex=3 x=53 y=14
+11:42:23.892 | OBJECT_MOVE → itemIndex=4 x=114 y=15
+11:42:24.027 | OBJECT_MOVE → itemIndex=0 x=37 y=1
+11:42:24.027 | OBJECT_MOVE → itemIndex=1 x=39 y=13
+11:42:24.028 | OBJECT_MOVE → itemIndex=2 x=43 y=14
+11:42:24.028 | OBJECT_MOVE → itemIndex=3 x=53 y=15
+11:42:24.028 | OBJECT_MOVE → itemIndex=4 x=114 y=16
+11:42:24.154 | OBJECT_MOVE → itemIndex=0 x=37 y=2
+11:42:24.155 | OBJECT_MOVE → itemIndex=1 x=39 y=14
+11:42:24.156 | OBJECT_MOVE → itemIndex=2 x=43 y=15
+11:42:24.156 | OBJECT_MOVE → itemIndex=3 x=53 y=16
+11:42:24.156 | OBJECT_MOVE → itemIndex=4 x=114 y=17
+11:42:24.156 | COLLISION → score=2 playerX=43 playerY=15
+11:42:24.157 | UPDATE → itemSpawned after collision x=67 y=0
+11:42:24.294 | OBJECT_MOVE → itemIndex=0 x=37 y=3
+11:42:24.295 | OBJECT_MOVE → itemIndex=1 x=39 y=15
+11:42:24.296 | OBJECT_MOVE → itemIndex=2 x=67 y=1
+11:42:24.296 | OBJECT_MOVE → itemIndex=3 x=53 y=17
+11:42:24.297 | OBJECT_MOVE → itemIndex=4 x=114 y=18
+11:42:24.415 | OBJECT_MOVE → itemIndex=0 x=37 y=4
+11:42:24.416 | OBJECT_MOVE → itemIndex=1 x=39 y=16
+11:42:24.416 | OBJECT_MOVE → itemIndex=2 x=67 y=2
+11:42:24.416 | OBJECT_MOVE → itemIndex=3 x=53 y=18
+11:42:24.417 | OBJECT_MOVE → itemIndex=4 x=114 y=19
+11:42:24.555 | OBJECT_MOVE → itemIndex=0 x=37 y=5
+11:42:24.556 | OBJECT_MOVE → itemIndex=1 x=39 y=17
+11:42:24.556 | OBJECT_MOVE → itemIndex=2 x=67 y=3
+11:42:24.557 | OBJECT_MOVE → itemIndex=3 x=53 y=19
+11:42:24.558 | OBJECT_MOVE → itemIndex=4 x=114 y=20
+11:42:24.687 | INPUT → key=RightArrow playerX=43 playerY=15
+11:42:24.688 | PLAYER_MOVED → x=44 y=15
+11:42:24.689 | OBJECT_MOVE → itemIndex=0 x=37 y=6
+11:42:24.689 | OBJECT_MOVE → itemIndex=1 x=39 y=18
+11:42:24.689 | OBJECT_MOVE → itemIndex=2 x=67 y=4
+11:42:24.690 | OBJECT_MOVE → itemIndex=3 x=53 y=20
+11:42:24.690 | OBJECT_MOVE → itemIndex=4 x=114 y=21
+11:42:24.822 | OBJECT_MOVE → itemIndex=0 x=37 y=7
+11:42:24.822 | OBJECT_MOVE → itemIndex=1 x=39 y=19
+11:42:24.823 | OBJECT_MOVE → itemIndex=2 x=67 y=5
+11:42:24.823 | OBJECT_MOVE → itemIndex=3 x=53 y=21
+11:42:24.824 | OBJECT_MOVE → itemIndex=4 x=114 y=22
+11:42:24.923 | INPUT → key=LeftArrow playerX=44 playerY=15
+11:42:24.923 | PLAYER_MOVED → x=43 y=15
+11:42:24.968 | OBJECT_MOVE → itemIndex=0 x=37 y=8
+11:42:24.969 | OBJECT_MOVE → itemIndex=1 x=39 y=20
+11:42:24.969 | OBJECT_MOVE → itemIndex=2 x=67 y=6
+11:42:24.970 | OBJECT_MOVE → itemIndex=3 x=53 y=22
+11:42:24.970 | OBJECT_MOVE → itemIndex=4 x=114 y=23
+11:42:25.102 | OBJECT_MOVE → itemIndex=0 x=37 y=9
+11:42:25.102 | OBJECT_MOVE → itemIndex=1 x=39 y=21
+11:42:25.103 | OBJECT_MOVE → itemIndex=2 x=67 y=7
+11:42:25.103 | OBJECT_MOVE → itemIndex=3 x=53 y=23
+11:42:25.104 | OBJECT_MOVE → itemIndex=4 x=114 y=24
+11:42:25.207 | OBJECT_MOVE → itemIndex=0 x=37 y=10
+11:42:25.208 | OBJECT_MOVE → itemIndex=1 x=39 y=22
+11:42:25.208 | OBJECT_MOVE → itemIndex=2 x=67 y=8
+11:42:25.209 | OBJECT_MOVE → itemIndex=3 x=53 y=24
+11:42:25.209 | OBJECT_MOVE → itemIndex=4 x=114 y=25
+11:42:25.337 | OBJECT_MOVE → itemIndex=0 x=37 y=11
+11:42:25.337 | OBJECT_MOVE → itemIndex=1 x=39 y=23
+11:42:25.338 | OBJECT_MOVE → itemIndex=2 x=67 y=9
+11:42:25.338 | OBJECT_MOVE → itemIndex=3 x=53 y=25
+11:42:25.339 | OBJECT_MOVE → itemIndex=4 x=114 y=26
+11:42:25.469 | OBJECT_MOVE → itemIndex=0 x=37 y=12
+11:42:25.469 | OBJECT_MOVE → itemIndex=1 x=39 y=24
+11:42:25.470 | OBJECT_MOVE → itemIndex=2 x=67 y=10
+11:42:25.470 | OBJECT_MOVE → itemIndex=3 x=53 y=26
+11:42:25.471 | OBJECT_MOVE → itemIndex=4 x=114 y=27
+11:42:25.516 | INPUT → key=LeftArrow playerX=43 playerY=15
+11:42:25.516 | PLAYER_MOVED → x=42 y=15
+11:42:25.552 | INPUT → key=LeftArrow playerX=42 playerY=15
+11:42:25.552 | PLAYER_MOVED → x=41 y=15
+11:42:25.599 | INPUT → key=LeftArrow playerX=41 playerY=15
+11:42:25.599 | PLAYER_MOVED → x=40 y=15
+11:42:25.600 | OBJECT_MOVE → itemIndex=0 x=37 y=13
+11:42:25.600 | OBJECT_MOVE → itemIndex=1 x=39 y=25
+11:42:25.600 | OBJECT_MOVE → itemIndex=2 x=67 y=11
+11:42:25.601 | OBJECT_MOVE → itemIndex=3 x=53 y=27
+11:42:25.601 | OBJECT_MOVE → itemIndex=4 x=114 y=28
+11:42:25.651 | INPUT → key=LeftArrow playerX=40 playerY=15
+11:42:25.651 | PLAYER_MOVED → x=39 y=15
+11:42:25.697 | INPUT → key=LeftArrow playerX=39 playerY=15
+11:42:25.698 | PLAYER_MOVED → x=38 y=15
+11:42:25.737 | INPUT → key=LeftArrow playerX=38 playerY=15
+11:42:25.737 | PLAYER_MOVED → x=37 y=15
+11:42:25.738 | OBJECT_MOVE → itemIndex=0 x=37 y=14
+11:42:25.738 | OBJECT_MOVE → itemIndex=1 x=39 y=26
+11:42:25.739 | OBJECT_MOVE → itemIndex=2 x=67 y=12
+11:42:25.739 | OBJECT_MOVE → itemIndex=3 x=53 y=28
+11:42:25.740 | OBJECT_MOVE → itemIndex=4 x=114 y=29
+11:42:25.784 | INPUT → key=LeftArrow playerX=37 playerY=15
+11:42:25.784 | PLAYER_MOVED → x=36 y=15
+11:42:25.831 | INPUT → key=LeftArrow playerX=36 playerY=15
+11:42:25.831 | PLAYER_MOVED → x=35 y=15
+11:42:25.879 | INPUT → key=LeftArrow playerX=35 playerY=15
+11:42:25.880 | PLAYER_MOVED → x=34 y=15
+11:42:25.880 | OBJECT_MOVE → itemIndex=0 x=37 y=15
+11:42:25.881 | OBJECT_MOVE → itemIndex=1 x=39 y=27
+11:42:25.881 | OBJECT_MOVE → itemIndex=2 x=67 y=13
+11:42:25.882 | OBJECT_MOVE → itemIndex=3 x=53 y=29
+11:42:25.882 | UPDATE → itemSpawned x=97 y=0
+11:42:26.005 | OBJECT_MOVE → itemIndex=0 x=37 y=16
+11:42:26.005 | OBJECT_MOVE → itemIndex=1 x=39 y=28
+11:42:26.006 | OBJECT_MOVE → itemIndex=2 x=67 y=14
+11:42:26.006 | UPDATE → itemSpawned x=25 y=0
+11:42:26.006 | OBJECT_MOVE → itemIndex=4 x=97 y=1
+11:42:26.138 | OBJECT_MOVE → itemIndex=0 x=37 y=17
+11:42:26.139 | OBJECT_MOVE → itemIndex=1 x=39 y=29
+11:42:26.140 | OBJECT_MOVE → itemIndex=2 x=67 y=15
+11:42:26.141 | OBJECT_MOVE → itemIndex=3 x=25 y=1
+11:42:26.141 | OBJECT_MOVE → itemIndex=4 x=97 y=2
+11:42:26.185 | INPUT → key=RightArrow playerX=34 playerY=15
+11:42:26.186 | PLAYER_MOVED → x=35 y=15
+11:42:26.269 | OBJECT_MOVE → itemIndex=0 x=37 y=18
+11:42:26.269 | UPDATE → itemSpawned x=94 y=0
+11:42:26.270 | OBJECT_MOVE → itemIndex=2 x=67 y=16
+11:42:26.270 | OBJECT_MOVE → itemIndex=3 x=25 y=2
+11:42:26.271 | OBJECT_MOVE → itemIndex=4 x=97 y=3
+11:42:26.453 | OBJECT_MOVE → itemIndex=0 x=37 y=19
+11:42:26.454 | OBJECT_MOVE → itemIndex=1 x=94 y=1
+11:42:26.456 | OBJECT_MOVE → itemIndex=2 x=67 y=17
+11:42:26.457 | OBJECT_MOVE → itemIndex=3 x=25 y=3
+11:42:26.457 | OBJECT_MOVE → itemIndex=4 x=97 y=4
+11:42:26.589 | OBJECT_MOVE → itemIndex=0 x=37 y=20
+11:42:26.590 | OBJECT_MOVE → itemIndex=1 x=94 y=2
+11:42:26.590 | OBJECT_MOVE → itemIndex=2 x=67 y=18
+11:42:26.591 | OBJECT_MOVE → itemIndex=3 x=25 y=4
+11:42:26.591 | OBJECT_MOVE → itemIndex=4 x=97 y=5
+11:42:26.670 | INPUT → key=LeftArrow playerX=35 playerY=15
+11:42:26.671 | PLAYER_MOVED → x=34 y=15
+11:42:26.721 | OBJECT_MOVE → itemIndex=0 x=37 y=21
+11:42:26.722 | OBJECT_MOVE → itemIndex=1 x=94 y=3
+11:42:26.722 | OBJECT_MOVE → itemIndex=2 x=67 y=19
+11:42:26.722 | OBJECT_MOVE → itemIndex=3 x=25 y=5
+11:42:26.723 | OBJECT_MOVE → itemIndex=4 x=97 y=6
+11:42:26.857 | OBJECT_MOVE → itemIndex=0 x=37 y=22
+11:42:26.857 | OBJECT_MOVE → itemIndex=1 x=94 y=4
+11:42:26.858 | OBJECT_MOVE → itemIndex=2 x=67 y=20
+11:42:26.859 | OBJECT_MOVE → itemIndex=3 x=25 y=6
+11:42:26.859 | OBJECT_MOVE → itemIndex=4 x=97 y=7
+11:42:26.981 | OBJECT_MOVE → itemIndex=0 x=37 y=23
+11:42:26.982 | OBJECT_MOVE → itemIndex=1 x=94 y=5
+11:42:26.982 | OBJECT_MOVE → itemIndex=2 x=67 y=21
+11:42:26.983 | OBJECT_MOVE → itemIndex=3 x=25 y=7
+11:42:26.984 | OBJECT_MOVE → itemIndex=4 x=97 y=8
+11:42:27.119 | OBJECT_MOVE → itemIndex=0 x=37 y=24
+11:42:27.120 | OBJECT_MOVE → itemIndex=1 x=94 y=6
+11:42:27.120 | OBJECT_MOVE → itemIndex=2 x=67 y=22
+11:42:27.121 | OBJECT_MOVE → itemIndex=3 x=25 y=8
+11:42:27.121 | OBJECT_MOVE → itemIndex=4 x=97 y=9
+11:42:27.250 | OBJECT_MOVE → itemIndex=0 x=37 y=25
+11:42:27.251 | OBJECT_MOVE → itemIndex=1 x=94 y=7
+11:42:27.251 | OBJECT_MOVE → itemIndex=2 x=67 y=23
+11:42:27.252 | OBJECT_MOVE → itemIndex=3 x=25 y=9
+11:42:27.255 | OBJECT_MOVE → itemIndex=4 x=97 y=10
+11:42:27.296 | INPUT → key=LeftArrow playerX=34 playerY=15
+11:42:27.297 | PLAYER_MOVED → x=33 y=15
+11:42:27.342 | INPUT → key=LeftArrow playerX=33 playerY=15
+11:42:27.343 | PLAYER_MOVED → x=32 y=15
+11:42:27.390 | INPUT → key=LeftArrow playerX=32 playerY=15
+11:42:27.390 | PLAYER_MOVED → x=31 y=15
+11:42:27.391 | OBJECT_MOVE → itemIndex=0 x=37 y=26
+11:42:27.392 | OBJECT_MOVE → itemIndex=1 x=94 y=8
+11:42:27.392 | OBJECT_MOVE → itemIndex=2 x=67 y=24
+11:42:27.393 | OBJECT_MOVE → itemIndex=3 x=25 y=10
+11:42:27.393 | OBJECT_MOVE → itemIndex=4 x=97 y=11
+11:42:27.437 | INPUT → key=LeftArrow playerX=31 playerY=15
+11:42:27.437 | PLAYER_MOVED → x=30 y=15
+11:42:27.483 | INPUT → key=LeftArrow playerX=30 playerY=15
+11:42:27.484 | PLAYER_MOVED → x=29 y=15
+11:42:27.531 | INPUT → key=LeftArrow playerX=29 playerY=15
+11:42:27.532 | PLAYER_MOVED → x=28 y=15
+11:42:27.533 | OBJECT_MOVE → itemIndex=0 x=37 y=27
+11:42:27.533 | OBJECT_MOVE → itemIndex=1 x=94 y=9
+11:42:27.533 | OBJECT_MOVE → itemIndex=2 x=67 y=25
+11:42:27.533 | OBJECT_MOVE → itemIndex=3 x=25 y=11
+11:42:27.534 | OBJECT_MOVE → itemIndex=4 x=97 y=12
+11:42:27.582 | INPUT → key=LeftArrow playerX=28 playerY=15
+11:42:27.582 | PLAYER_MOVED → x=27 y=15
+11:42:27.625 | INPUT → key=LeftArrow playerX=27 playerY=15
+11:42:27.626 | PLAYER_MOVED → x=26 y=15
+11:42:27.673 | INPUT → key=LeftArrow playerX=26 playerY=15
+11:42:27.674 | PLAYER_MOVED → x=25 y=15
+11:42:27.674 | OBJECT_MOVE → itemIndex=0 x=37 y=28
+11:42:27.675 | OBJECT_MOVE → itemIndex=1 x=94 y=10
+11:42:27.675 | OBJECT_MOVE → itemIndex=2 x=67 y=26
+11:42:27.675 | OBJECT_MOVE → itemIndex=3 x=25 y=12
+11:42:27.676 | OBJECT_MOVE → itemIndex=4 x=97 y=13
+11:42:27.725 | INPUT → key=LeftArrow playerX=25 playerY=15
+11:42:27.725 | PLAYER_MOVED → x=24 y=15
+11:42:27.775 | INPUT → key=LeftArrow playerX=24 playerY=15
+11:42:27.775 | PLAYER_MOVED → x=23 y=15
+11:42:27.822 | INPUT → key=LeftArrow playerX=23 playerY=15
+11:42:27.822 | PLAYER_MOVED → x=22 y=15
+11:42:27.823 | OBJECT_MOVE → itemIndex=0 x=37 y=29
+11:42:27.823 | OBJECT_MOVE → itemIndex=1 x=94 y=11
+11:42:27.823 | OBJECT_MOVE → itemIndex=2 x=67 y=27
+11:42:27.823 | OBJECT_MOVE → itemIndex=3 x=25 y=13
+11:42:27.823 | OBJECT_MOVE → itemIndex=4 x=97 y=14
+11:42:27.870 | INPUT → key=RightArrow playerX=22 playerY=15
+11:42:27.871 | PLAYER_MOVED → x=23 y=15
+11:42:27.949 | UPDATE → itemSpawned x=53 y=0
+11:42:27.949 | OBJECT_MOVE → itemIndex=1 x=94 y=12
+11:42:27.950 | OBJECT_MOVE → itemIndex=2 x=67 y=28
+11:42:27.950 | OBJECT_MOVE → itemIndex=3 x=25 y=14
+11:42:27.951 | OBJECT_MOVE → itemIndex=4 x=97 y=15
+11:42:28.090 | INPUT → key=RightArrow playerX=23 playerY=15
+11:42:28.092 | PLAYER_MOVED → x=24 y=15
+11:42:28.092 | OBJECT_MOVE → itemIndex=0 x=53 y=1
+11:42:28.093 | OBJECT_MOVE → itemIndex=1 x=94 y=13
+11:42:28.093 | OBJECT_MOVE → itemIndex=2 x=67 y=29
+11:42:28.094 | OBJECT_MOVE → itemIndex=3 x=25 y=15
+11:42:28.094 | OBJECT_MOVE → itemIndex=4 x=97 y=16
+11:42:28.225 | OBJECT_MOVE → itemIndex=0 x=53 y=2
+11:42:28.226 | OBJECT_MOVE → itemIndex=1 x=94 y=14
+11:42:28.226 | UPDATE → itemSpawned x=31 y=0
+11:42:28.226 | OBJECT_MOVE → itemIndex=3 x=25 y=16
+11:42:28.227 | OBJECT_MOVE → itemIndex=4 x=97 y=17
+11:42:28.321 | INPUT → key=RightArrow playerX=24 playerY=15
+11:42:28.321 | PLAYER_MOVED → x=25 y=15
+11:42:28.369 | OBJECT_MOVE → itemIndex=0 x=53 y=3
+11:42:28.370 | OBJECT_MOVE → itemIndex=1 x=94 y=15
+11:42:28.370 | OBJECT_MOVE → itemIndex=2 x=31 y=1
+11:42:28.371 | OBJECT_MOVE → itemIndex=3 x=25 y=17
+11:42:28.371 | OBJECT_MOVE → itemIndex=4 x=97 y=18
+11:42:28.497 | OBJECT_MOVE → itemIndex=0 x=53 y=4
+11:42:28.498 | OBJECT_MOVE → itemIndex=1 x=94 y=16
+11:42:28.498 | OBJECT_MOVE → itemIndex=2 x=31 y=2
+11:42:28.499 | OBJECT_MOVE → itemIndex=3 x=25 y=18
+11:42:28.499 | OBJECT_MOVE → itemIndex=4 x=97 y=19
+11:42:28.625 | INPUT → key=RightArrow playerX=25 playerY=15
+11:42:28.625 | PLAYER_MOVED → x=26 y=15
+11:42:28.626 | OBJECT_MOVE → itemIndex=0 x=53 y=5
+11:42:28.626 | OBJECT_MOVE → itemIndex=1 x=94 y=17
+11:42:28.627 | OBJECT_MOVE → itemIndex=2 x=31 y=3
+11:42:28.627 | OBJECT_MOVE → itemIndex=3 x=25 y=19
+11:42:28.627 | OBJECT_MOVE → itemIndex=4 x=97 y=20
+11:42:28.772 | OBJECT_MOVE → itemIndex=0 x=53 y=6
+11:42:28.774 | OBJECT_MOVE → itemIndex=1 x=94 y=18
+11:42:28.774 | OBJECT_MOVE → itemIndex=2 x=31 y=4
+11:42:28.775 | OBJECT_MOVE → itemIndex=3 x=25 y=20
+11:42:28.775 | OBJECT_MOVE → itemIndex=4 x=97 y=21
+11:42:28.872 | INPUT → key=RightArrow playerX=26 playerY=15
+11:42:28.872 | PLAYER_MOVED → x=27 y=15
+11:42:28.920 | OBJECT_MOVE → itemIndex=0 x=53 y=7
+11:42:28.921 | OBJECT_MOVE → itemIndex=1 x=94 y=19
+11:42:28.921 | OBJECT_MOVE → itemIndex=2 x=31 y=5
+11:42:28.922 | OBJECT_MOVE → itemIndex=3 x=25 y=21
+11:42:28.923 | OBJECT_MOVE → itemIndex=4 x=97 y=22
+11:42:29.050 | OBJECT_MOVE → itemIndex=0 x=53 y=8
+11:42:29.051 | OBJECT_MOVE → itemIndex=1 x=94 y=20
+11:42:29.052 | OBJECT_MOVE → itemIndex=2 x=31 y=6
+11:42:29.052 | OBJECT_MOVE → itemIndex=3 x=25 y=22
+11:42:29.052 | OBJECT_MOVE → itemIndex=4 x=97 y=23
+11:42:29.098 | INPUT → key=RightArrow playerX=27 playerY=15
+11:42:29.099 | PLAYER_MOVED → x=28 y=15
+11:42:29.192 | OBJECT_MOVE → itemIndex=0 x=53 y=9
+11:42:29.193 | OBJECT_MOVE → itemIndex=1 x=94 y=21
+11:42:29.193 | OBJECT_MOVE → itemIndex=2 x=31 y=7
+11:42:29.194 | OBJECT_MOVE → itemIndex=3 x=25 y=23
+11:42:29.194 | OBJECT_MOVE → itemIndex=4 x=97 y=24
+11:42:29.322 | OBJECT_MOVE → itemIndex=0 x=53 y=10
+11:42:29.322 | OBJECT_MOVE → itemIndex=1 x=94 y=22
+11:42:29.323 | OBJECT_MOVE → itemIndex=2 x=31 y=8
+11:42:29.323 | OBJECT_MOVE → itemIndex=3 x=25 y=24
+11:42:29.324 | OBJECT_MOVE → itemIndex=4 x=97 y=25
+11:42:29.441 | INPUT → key=RightArrow playerX=28 playerY=15
+11:42:29.442 | PLAYER_MOVED → x=29 y=15
+11:42:29.443 | OBJECT_MOVE → itemIndex=0 x=53 y=11
+11:42:29.443 | OBJECT_MOVE → itemIndex=1 x=94 y=23
+11:42:29.444 | OBJECT_MOVE → itemIndex=2 x=31 y=9
+11:42:29.445 | OBJECT_MOVE → itemIndex=3 x=25 y=25
+11:42:29.445 | OBJECT_MOVE → itemIndex=4 x=97 y=26
+11:42:29.584 | OBJECT_MOVE → itemIndex=0 x=53 y=12
+11:42:29.585 | OBJECT_MOVE → itemIndex=1 x=94 y=24
+11:42:29.585 | OBJECT_MOVE → itemIndex=2 x=31 y=10
+11:42:29.585 | OBJECT_MOVE → itemIndex=3 x=25 y=26
+11:42:29.586 | OBJECT_MOVE → itemIndex=4 x=97 y=27
+11:42:29.729 | INPUT → key=RightArrow playerX=29 playerY=15
+11:42:29.730 | PLAYER_MOVED → x=30 y=15
+11:42:29.730 | OBJECT_MOVE → itemIndex=0 x=53 y=13
+11:42:29.731 | OBJECT_MOVE → itemIndex=1 x=94 y=25
+11:42:29.732 | OBJECT_MOVE → itemIndex=2 x=31 y=11
+11:42:29.732 | OBJECT_MOVE → itemIndex=3 x=25 y=27
+11:42:29.733 | OBJECT_MOVE → itemIndex=4 x=97 y=28
+11:42:29.870 | OBJECT_MOVE → itemIndex=0 x=53 y=14
+11:42:29.871 | OBJECT_MOVE → itemIndex=1 x=94 y=26
+11:42:29.871 | OBJECT_MOVE → itemIndex=2 x=31 y=12
+11:42:29.872 | OBJECT_MOVE → itemIndex=3 x=25 y=28
+11:42:29.872 | OBJECT_MOVE → itemIndex=4 x=97 y=29
+11:42:29.963 | INPUT → key=RightArrow playerX=30 playerY=15
+11:42:29.964 | PLAYER_MOVED → x=31 y=15
+11:42:30.010 | OBJECT_MOVE → itemIndex=0 x=53 y=15
+11:42:30.011 | OBJECT_MOVE → itemIndex=1 x=94 y=27
+11:42:30.011 | OBJECT_MOVE → itemIndex=2 x=31 y=13
+11:42:30.012 | OBJECT_MOVE → itemIndex=3 x=25 y=29
+11:42:30.012 | UPDATE → itemSpawned x=95 y=0
+11:42:30.132 | OBJECT_MOVE → itemIndex=0 x=53 y=16
+11:42:30.132 | OBJECT_MOVE → itemIndex=1 x=94 y=28
+11:42:30.133 | OBJECT_MOVE → itemIndex=2 x=31 y=14
+11:42:30.134 | UPDATE → itemSpawned x=39 y=0
+11:42:30.134 | OBJECT_MOVE → itemIndex=4 x=95 y=1
+11:42:30.272 | OBJECT_MOVE → itemIndex=0 x=53 y=17
+11:42:30.272 | OBJECT_MOVE → itemIndex=1 x=94 y=29
+11:42:30.272 | OBJECT_MOVE → itemIndex=2 x=31 y=15
+11:42:30.273 | OBJECT_MOVE → itemIndex=3 x=39 y=1
+11:42:30.273 | OBJECT_MOVE → itemIndex=4 x=95 y=2
+11:42:30.274 | COLLISION → score=3 playerX=31 playerY=15
+11:42:30.274 | UPDATE → itemSpawned after collision x=65 y=0
+11:42:30.422 | OBJECT_MOVE → itemIndex=0 x=53 y=18
+11:42:30.423 | UPDATE → itemSpawned x=107 y=0
+11:42:30.423 | OBJECT_MOVE → itemIndex=2 x=65 y=1
+11:42:30.424 | OBJECT_MOVE → itemIndex=3 x=39 y=2
+11:42:30.424 | OBJECT_MOVE → itemIndex=4 x=95 y=3
+11:42:30.548 | OBJECT_MOVE → itemIndex=0 x=53 y=19
+11:42:30.549 | OBJECT_MOVE → itemIndex=1 x=107 y=1
+11:42:30.550 | OBJECT_MOVE → itemIndex=2 x=65 y=2
+11:42:30.550 | OBJECT_MOVE → itemIndex=3 x=39 y=3
+11:42:30.550 | OBJECT_MOVE → itemIndex=4 x=95 y=4
+11:42:30.594 | INPUT → key=RightArrow playerX=31 playerY=15
+11:42:30.595 | PLAYER_MOVED → x=32 y=15
+11:42:30.674 | OBJECT_MOVE → itemIndex=0 x=53 y=20
+11:42:30.674 | OBJECT_MOVE → itemIndex=1 x=107 y=2
+11:42:30.675 | OBJECT_MOVE → itemIndex=2 x=65 y=3
+11:42:30.675 | OBJECT_MOVE → itemIndex=3 x=39 y=4
+11:42:30.676 | OBJECT_MOVE → itemIndex=4 x=95 y=5
+11:42:30.803 | OBJECT_MOVE → itemIndex=0 x=53 y=21
+11:42:30.804 | OBJECT_MOVE → itemIndex=1 x=107 y=3
+11:42:30.805 | OBJECT_MOVE → itemIndex=2 x=65 y=4
+11:42:30.805 | OBJECT_MOVE → itemIndex=3 x=39 y=5
+11:42:30.805 | OBJECT_MOVE → itemIndex=4 x=95 y=6
+11:42:30.838 | INPUT → key=RightArrow playerX=32 playerY=15
+11:42:30.838 | PLAYER_MOVED → x=33 y=15
+11:42:30.919 | OBJECT_MOVE → itemIndex=0 x=53 y=22
+11:42:30.920 | OBJECT_MOVE → itemIndex=1 x=107 y=4
+11:42:30.920 | OBJECT_MOVE → itemIndex=2 x=65 y=5
+11:42:30.921 | OBJECT_MOVE → itemIndex=3 x=39 y=6
+11:42:30.921 | OBJECT_MOVE → itemIndex=4 x=95 y=7
+11:42:31.032 | OBJECT_MOVE → itemIndex=0 x=53 y=23
+11:42:31.033 | OBJECT_MOVE → itemIndex=1 x=107 y=5
+11:42:31.033 | OBJECT_MOVE → itemIndex=2 x=65 y=6
+11:42:31.034 | OBJECT_MOVE → itemIndex=3 x=39 y=7
+11:42:31.034 | OBJECT_MOVE → itemIndex=4 x=95 y=8
+11:42:31.079 | INPUT → key=RightArrow playerX=33 playerY=15
+11:42:31.080 | PLAYER_MOVED → x=34 y=15
+11:42:31.159 | OBJECT_MOVE → itemIndex=0 x=53 y=24
+11:42:31.159 | OBJECT_MOVE → itemIndex=1 x=107 y=6
+11:42:31.160 | OBJECT_MOVE → itemIndex=2 x=65 y=7
+11:42:31.160 | OBJECT_MOVE → itemIndex=3 x=39 y=8
+11:42:31.161 | OBJECT_MOVE → itemIndex=4 x=95 y=9
+11:42:31.299 | INPUT → key=RightArrow playerX=34 playerY=15
+11:42:31.299 | PLAYER_MOVED → x=35 y=15
+11:42:31.300 | OBJECT_MOVE → itemIndex=0 x=53 y=25
+11:42:31.300 | OBJECT_MOVE → itemIndex=1 x=107 y=7
+11:42:31.300 | OBJECT_MOVE → itemIndex=2 x=65 y=8
+11:42:31.301 | OBJECT_MOVE → itemIndex=3 x=39 y=9
+11:42:31.301 | OBJECT_MOVE → itemIndex=4 x=95 y=10
+11:42:31.422 | OBJECT_MOVE → itemIndex=0 x=53 y=26
+11:42:31.422 | OBJECT_MOVE → itemIndex=1 x=107 y=8
+11:42:31.422 | OBJECT_MOVE → itemIndex=2 x=65 y=9
+11:42:31.423 | OBJECT_MOVE → itemIndex=3 x=39 y=10
+11:42:31.423 | OBJECT_MOVE → itemIndex=4 x=95 y=11
+11:42:31.504 | INPUT → key=RightArrow playerX=35 playerY=15
+11:42:31.505 | PLAYER_MOVED → x=36 y=15
+11:42:31.538 | OBJECT_MOVE → itemIndex=0 x=53 y=27
+11:42:31.539 | OBJECT_MOVE → itemIndex=1 x=107 y=9
+11:42:31.539 | OBJECT_MOVE → itemIndex=2 x=65 y=10
+11:42:31.540 | OBJECT_MOVE → itemIndex=3 x=39 y=11
+11:42:31.540 | OBJECT_MOVE → itemIndex=4 x=95 y=12
+11:42:31.657 | OBJECT_MOVE → itemIndex=0 x=53 y=28
+11:42:31.658 | OBJECT_MOVE → itemIndex=1 x=107 y=10
+11:42:31.658 | OBJECT_MOVE → itemIndex=2 x=65 y=11
+11:42:31.659 | OBJECT_MOVE → itemIndex=3 x=39 y=12
+11:42:31.659 | OBJECT_MOVE → itemIndex=4 x=95 y=13
+11:42:31.741 | INPUT → key=RightArrow playerX=36 playerY=15
+11:42:31.742 | PLAYER_MOVED → x=37 y=15
+11:42:31.788 | OBJECT_MOVE → itemIndex=0 x=53 y=29
+11:42:31.789 | OBJECT_MOVE → itemIndex=1 x=107 y=11
+11:42:31.789 | OBJECT_MOVE → itemIndex=2 x=65 y=12
+11:42:31.790 | OBJECT_MOVE → itemIndex=3 x=39 y=13
+11:42:31.790 | OBJECT_MOVE → itemIndex=4 x=95 y=14
+11:42:31.925 | UPDATE → itemSpawned x=105 y=0
+11:42:31.926 | OBJECT_MOVE → itemIndex=1 x=107 y=12
+11:42:31.927 | OBJECT_MOVE → itemIndex=2 x=65 y=13
+11:42:31.927 | OBJECT_MOVE → itemIndex=3 x=39 y=14
+11:42:31.927 | OBJECT_MOVE → itemIndex=4 x=95 y=15
+11:42:31.975 | INPUT → key=RightArrow playerX=37 playerY=15
+11:42:31.976 | PLAYER_MOVED → x=38 y=15
+11:42:32.059 | OBJECT_MOVE → itemIndex=0 x=105 y=1
+11:42:32.060 | OBJECT_MOVE → itemIndex=1 x=107 y=13
+11:42:32.060 | OBJECT_MOVE → itemIndex=2 x=65 y=14
+11:42:32.061 | OBJECT_MOVE → itemIndex=3 x=39 y=15
+11:42:32.061 | OBJECT_MOVE → itemIndex=4 x=95 y=16
+11:42:32.188 | INPUT → key=RightArrow playerX=38 playerY=15
+11:42:32.189 | PLAYER_MOVED → x=39 y=15
+11:42:32.189 | OBJECT_MOVE → itemIndex=0 x=105 y=2
+11:42:32.190 | OBJECT_MOVE → itemIndex=1 x=107 y=14
+11:42:32.190 | OBJECT_MOVE → itemIndex=2 x=65 y=15
+11:42:32.191 | OBJECT_MOVE → itemIndex=3 x=39 y=16
+11:42:32.191 | OBJECT_MOVE → itemIndex=4 x=95 y=17
+11:42:32.297 | OBJECT_MOVE → itemIndex=0 x=105 y=3
+11:42:32.298 | OBJECT_MOVE → itemIndex=1 x=107 y=15
+11:42:32.298 | OBJECT_MOVE → itemIndex=2 x=65 y=16
+11:42:32.298 | OBJECT_MOVE → itemIndex=3 x=39 y=17
+11:42:32.298 | OBJECT_MOVE → itemIndex=4 x=95 y=18
+11:42:32.420 | INPUT → key=RightArrow playerX=39 playerY=15
+11:42:32.420 | PLAYER_MOVED → x=40 y=15
+11:42:32.421 | OBJECT_MOVE → itemIndex=0 x=105 y=4
+11:42:32.421 | OBJECT_MOVE → itemIndex=1 x=107 y=16
+11:42:32.421 | OBJECT_MOVE → itemIndex=2 x=65 y=17
+11:42:32.422 | OBJECT_MOVE → itemIndex=3 x=39 y=18
+11:42:32.422 | OBJECT_MOVE → itemIndex=4 x=95 y=19
+11:42:32.423 | GAME OVER → Reason=Sure Doldu FinalScore=3
